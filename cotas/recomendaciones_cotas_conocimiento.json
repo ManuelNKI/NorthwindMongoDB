@@ -1,0 +1,92 @@
+[
+    {
+        "Empleado_ID":1,
+        "Empleado_Nombre":"Nancy Davolio",
+        "Perfil_Cota":"2. Objetivo Medio",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":7617.3913043478,
+        "Venta_Promedio":6093.9130434782
+    },
+    {
+        "Empleado_ID":2,
+        "Empleado_Nombre":"Andrew Fuller",
+        "Perfil_Cota":"1. Bajo Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":6347.8260869565,
+        "Venta_Promedio":5078.2608695652
+    },
+    {
+        "Empleado_ID":3,
+        "Empleado_Nombre":"Janet Leverling",
+        "Perfil_Cota":"2. Objetivo Medio",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":7617.3913043478,
+        "Venta_Promedio":6093.9130434782
+    },
+    {
+        "Empleado_ID":4,
+        "Empleado_Nombre":"Margaret Peacock",
+        "Perfil_Cota":"3. Alto Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":12695.652173913,
+        "Venta_Promedio":10156.5217391304
+    },
+    {
+        "Empleado_ID":5,
+        "Empleado_Nombre":"Steven Buchanan",
+        "Perfil_Cota":"1. Bajo Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":5078.2608695652,
+        "Venta_Promedio":4062.6086956522
+    },
+    {
+        "Empleado_ID":6,
+        "Empleado_Nombre":"Michael Suyama",
+        "Perfil_Cota":"1. Bajo Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":5078.2608695652,
+        "Venta_Promedio":4062.6086956522
+    },
+    {
+        "Empleado_ID":7,
+        "Empleado_Nombre":"Robert King",
+        "Perfil_Cota":"1. Bajo Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":5078.2608695652,
+        "Venta_Promedio":4062.6086956522
+    },
+    {
+        "Empleado_ID":8,
+        "Empleado_Nombre":"Laura Callahan",
+        "Perfil_Cota":"2. Objetivo Medio",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":7617.3913043478,
+        "Venta_Promedio":6093.9130434782
+    },
+    {
+        "Empleado_ID":9,
+        "Empleado_Nombre":"Anne Dodsworth",
+        "Perfil_Cota":"1. Bajo Objetivo",
+        "Sistema":"Conocimiento (Gap Analysis)",
+        "Prioridad":1,
+        "Accion_Recomendada":"Ajustar meta o reforzar soporte comercial",
+        "Meta_Promedio":6347.8260869565,
+        "Venta_Promedio":5078.2608695652
+    }
+]

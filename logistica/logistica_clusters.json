@@ -1,0 +1,170 @@
+[
+    {
+        "Pais_Destino":"Argentina",
+        "Costo_Promedio":37.41125,
+        "Retraso_Promedio":0.5,
+        "Preparacion_Promedio":8.125,
+        "Cluster_ID":0,
+        "Perfil_Logistica":"3. Critico"
+    },
+    {
+        "Pais_Destino":"Austria",
+        "Costo_Promedio":184.7875,
+        "Retraso_Promedio":0.175,
+        "Preparacion_Promedio":8.225,
+        "Cluster_ID":2,
+        "Perfil_Logistica":"2. Intermedio"
+    },
+    {
+        "Pais_Destino":"Belgium",
+        "Costo_Promedio":67.3757894737,
+        "Retraso_Promedio":0.0526315789,
+        "Preparacion_Promedio":9.1578947368,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Brazil",
+        "Costo_Promedio":58.7974698795,
+        "Retraso_Promedio":0.5662650602,
+        "Preparacion_Promedio":7.9397590361,
+        "Cluster_ID":0,
+        "Perfil_Logistica":"3. Critico"
+    },
+    {
+        "Pais_Destino":"Canada",
+        "Costo_Promedio":73.2696666667,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":5.7333333333,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Denmark",
+        "Costo_Promedio":77.5661111111,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":7.0,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Finland",
+        "Costo_Promedio":41.4040909091,
+        "Retraso_Promedio":0.0454545455,
+        "Preparacion_Promedio":5.5909090909,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"France",
+        "Costo_Promedio":55.0368831169,
+        "Retraso_Promedio":0.3376623377,
+        "Preparacion_Promedio":8.2207792208,
+        "Cluster_ID":0,
+        "Perfil_Logistica":"3. Critico"
+    },
+    {
+        "Pais_Destino":"Germany",
+        "Costo_Promedio":92.4859016393,
+        "Retraso_Promedio":0.2540983607,
+        "Preparacion_Promedio":7.8770491803,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Ireland",
+        "Costo_Promedio":145.0126315789,
+        "Retraso_Promedio":0.7894736842,
+        "Preparacion_Promedio":11.0,
+        "Cluster_ID":2,
+        "Perfil_Logistica":"2. Intermedio"
+    },
+    {
+        "Pais_Destino":"Italy",
+        "Costo_Promedio":30.8728571429,
+        "Retraso_Promedio":0.2142857143,
+        "Preparacion_Promedio":7.6071428571,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Mexico",
+        "Costo_Promedio":40.0992857143,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":7.5357142857,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Norway",
+        "Costo_Promedio":45.9166666667,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":7.0,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Poland",
+        "Costo_Promedio":25.1057142857,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":8.0,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Portugal",
+        "Costo_Promedio":49.5023076923,
+        "Retraso_Promedio":0.0769230769,
+        "Preparacion_Promedio":8.6923076923,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"Spain",
+        "Costo_Promedio":37.4734782609,
+        "Retraso_Promedio":0.7391304348,
+        "Preparacion_Promedio":9.2173913043,
+        "Cluster_ID":0,
+        "Perfil_Logistica":"3. Critico"
+    },
+    {
+        "Pais_Destino":"Sweden",
+        "Costo_Promedio":87.5027027027,
+        "Retraso_Promedio":0.2702702703,
+        "Preparacion_Promedio":10.2162162162,
+        "Cluster_ID":2,
+        "Perfil_Logistica":"2. Intermedio"
+    },
+    {
+        "Pais_Destino":"Switzerland",
+        "Costo_Promedio":76.0294444444,
+        "Retraso_Promedio":0.0,
+        "Preparacion_Promedio":9.3888888889,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    },
+    {
+        "Pais_Destino":"UK",
+        "Costo_Promedio":52.7548214286,
+        "Retraso_Promedio":0.4107142857,
+        "Preparacion_Promedio":8.1964285714,
+        "Cluster_ID":0,
+        "Perfil_Logistica":"3. Critico"
+    },
+    {
+        "Pais_Destino":"USA",
+        "Costo_Promedio":112.8794262295,
+        "Retraso_Promedio":0.2540983607,
+        "Preparacion_Promedio":9.3196721311,
+        "Cluster_ID":2,
+        "Perfil_Logistica":"2. Intermedio"
+    },
+    {
+        "Pais_Destino":"Venezuela",
+        "Costo_Promedio":59.4604347826,
+        "Retraso_Promedio":0.2608695652,
+        "Preparacion_Promedio":7.9130434783,
+        "Cluster_ID":1,
+        "Perfil_Logistica":"1. Puntual"
+    }
+]

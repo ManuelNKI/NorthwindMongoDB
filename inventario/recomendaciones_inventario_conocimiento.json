@@ -1,0 +1,618 @@
+[
+    {
+        "Producto_ID":1,
+        "Producto_Nombre":"Chai",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":2,
+        "Producto_Nombre":"Chang",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":3,
+        "Producto_Nombre":"Aniseed Syrup",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":4,
+        "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":5,
+        "Producto_Nombre":"Chef Anton's Gumbo Mix",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":6,
+        "Producto_Nombre":"Grandma's Boysenberry Spread",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":7,
+        "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":8,
+        "Producto_Nombre":"Northwoods Cranberry Sauce",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":9,
+        "Producto_Nombre":"Mishi Kobe Niku",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":10,
+        "Producto_Nombre":"Ikura",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":11,
+        "Producto_Nombre":"Queso Cabrales",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":12,
+        "Producto_Nombre":"Queso Manchego La Pastora",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":13,
+        "Producto_Nombre":"Konbu",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":14,
+        "Producto_Nombre":"Tofu",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":15,
+        "Producto_Nombre":"Genen Shouyu",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":16,
+        "Producto_Nombre":"Pavlova",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":17,
+        "Producto_Nombre":"Alice Mutton",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":18,
+        "Producto_Nombre":"Carnarvon Tigers",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":19,
+        "Producto_Nombre":"Teatime Chocolate Biscuits",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":20,
+        "Producto_Nombre":"Sir Rodney's Marmalade",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":21,
+        "Producto_Nombre":"Sir Rodney's Scones",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":22,
+        "Producto_Nombre":"Gustaf's Knäckebröd",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":23,
+        "Producto_Nombre":"Tunnbröd",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":24,
+        "Producto_Nombre":"Guaraná Fantástica",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":25,
+        "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":26,
+        "Producto_Nombre":"Gumbär Gummibärchen",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":27,
+        "Producto_Nombre":"Schoggi Schokolade",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":28,
+        "Producto_Nombre":"Rössle Sauerkraut",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":29,
+        "Producto_Nombre":"Thüringer Rostbratwurst",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":30,
+        "Producto_Nombre":"Nord-Ost Matjeshering",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":31,
+        "Producto_Nombre":"Gorgonzola Telino",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":32,
+        "Producto_Nombre":"Mascarpone Fabioli",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":33,
+        "Producto_Nombre":"Geitost",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":34,
+        "Producto_Nombre":"Sasquatch Ale",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":35,
+        "Producto_Nombre":"Steeleye Stout",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":36,
+        "Producto_Nombre":"Inlagd Sill",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":37,
+        "Producto_Nombre":"Gravad lax",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":38,
+        "Producto_Nombre":"Côte de Blaye",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":39,
+        "Producto_Nombre":"Chartreuse verte",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":40,
+        "Producto_Nombre":"Boston Crab Meat",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":41,
+        "Producto_Nombre":"Jack's New England Clam Chowder",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":42,
+        "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":43,
+        "Producto_Nombre":"Ipoh Coffee",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":44,
+        "Producto_Nombre":"Gula Malacca",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":45,
+        "Producto_Nombre":"Rogede sild",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":46,
+        "Producto_Nombre":"Spegesild",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":47,
+        "Producto_Nombre":"Zaanse koeken",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":48,
+        "Producto_Nombre":"Chocolade",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":49,
+        "Producto_Nombre":"Maxilaku",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":50,
+        "Producto_Nombre":"Valkoinen suklaa",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":51,
+        "Producto_Nombre":"Manjimup Dried Apples",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":52,
+        "Producto_Nombre":"Filo Mix",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":53,
+        "Producto_Nombre":"Perth Pasties",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":54,
+        "Producto_Nombre":"Tourtière",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":55,
+        "Producto_Nombre":"Pâté chinois",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":56,
+        "Producto_Nombre":"Gnocchi di nonna Alice",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":57,
+        "Producto_Nombre":"Ravioli Angelo",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":58,
+        "Producto_Nombre":"Escargots de Bourgogne",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":59,
+        "Producto_Nombre":"Raclette Courdavault",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":60,
+        "Producto_Nombre":"Camembert Pierrot",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":61,
+        "Producto_Nombre":"Sirop d'érable",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":62,
+        "Producto_Nombre":"Tarte au sucre",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":63,
+        "Producto_Nombre":"Vegie-spread",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":64,
+        "Producto_Nombre":"Wimmers gute Semmelknödel",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":65,
+        "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":66,
+        "Producto_Nombre":"Louisiana Hot Spiced Okra",
+        "Perfil_Stock":"1. Bajo Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":67,
+        "Producto_Nombre":"Laughing Lumberjack Lager",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":68,
+        "Producto_Nombre":"Scottish Longbreads",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":69,
+        "Producto_Nombre":"Gudbrandsdalsost",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":70,
+        "Producto_Nombre":"Outback Lager",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":71,
+        "Producto_Nombre":"Flotemysost",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":72,
+        "Producto_Nombre":"Mozzarella di Giovanni",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":73,
+        "Producto_Nombre":"Röd Kaviar",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion y optimizar capital"
+    },
+    {
+        "Producto_ID":74,
+        "Producto_Nombre":"Longlife Tofu",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":1,
+        "Accion_Recomendada":"Reponer urgente"
+    },
+    {
+        "Producto_ID":75,
+        "Producto_Nombre":"Rhönbräu Klosterbier",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":76,
+        "Producto_Nombre":"Lakkalikööri",
+        "Perfil_Stock":"3. Alto Riesgo",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    },
+    {
+        "Producto_ID":77,
+        "Producto_Nombre":"Original Frankfurter grüne Soße",
+        "Perfil_Stock":"2. Riesgo Medio",
+        "Sistema":"Conocimiento",
+        "Prioridad":2,
+        "Accion_Recomendada":"Revisar rotacion"
+    }
+]

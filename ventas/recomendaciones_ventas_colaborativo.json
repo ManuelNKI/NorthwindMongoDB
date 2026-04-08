@@ -1,0 +1,2850 @@
+[
+    {
+        "Cliente_ID":"ALFKI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.5548712665
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.5548712665
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.4658728868
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.4658728868
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.439661735
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANATR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.9485404416
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.5787342742
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":1.1914748305
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.1662305074
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":1.1662305074
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANTON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":0.9076099764
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":0.9076099764
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.894365989
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.894365989
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":0.894365989
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"AROUT",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.7489536832
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":1.6852995631
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.3669779022
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.3669779022
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.3669779022
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BERGS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":2.5469977174
+            },
+            {
+                "Producto_ID":58,
+                "Producto_Nombre":"Escargots de Bourgogne",
+                "Score":2.0795028184
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":2.0567675314
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":2.0567675314
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":2.0397833085
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLAUS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":1.4503874256
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.4503874256
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.445809514
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":1.2969940572
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.0118025233
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLONP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":2.5309618645
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":2.0615214918
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":2.0615214918
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.5626930497
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":1.5626930497
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOLID",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.1939865523
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.1932145089
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.8769613102
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":0.8727033525
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.7942440812
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BONAP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.7619995403
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.7619995403
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.7545090872
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.3126297944
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.3051393413
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOTTM",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":2.4508960038
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.9670437597
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.9670437597
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Score":1.9670437597
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.9670437597
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BSBEV",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":1.1473352716
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.1392052848
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.1392052848
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.1392052848
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.1385375735
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CACTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.5849251455
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.5707814961
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":0.80446366
+            },
+            {
+                "Producto_ID":52,
+                "Producto_Nombre":"Filo Mix",
+                "Score":0.80446366
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.80446366
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CENTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.5348366853
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.4828505259
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.4033488619
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.4033488619
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":1.389259777
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CHOPS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":1.7250793048
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.7250793048
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.4110028198
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.3394457427
+            },
+            {
+                "Producto_ID":22,
+                "Producto_Nombre":"Gustaf's Knäckebröd",
+                "Score":1.3277632679
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"COMMI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.118231274
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.118231274
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.0877263294
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":1.0800543789
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":0.7496484247
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CONSH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.1080696394
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.0948368187
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":0.8741481562
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":0.8221528517
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.8097786122
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DRACD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":2.0883228425
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":2.0883228425
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":2.0337895035
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.6026387177
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":1.6006484853
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DUMON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":1.2371346134
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":1.2028750659
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.160996169
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":0.8193097742
+            },
+            {
+                "Producto_ID":14,
+                "Producto_Nombre":"Tofu",
+                "Score":0.8031325947
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"EASTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":2.0734098395
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.6858969433
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.6858969433
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.6790119088
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.6164537312
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ERNSH",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":2.6908750384
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":2.1766646438
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":2.1766646438
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":1.6572935302
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":1.6466162666
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FAMIA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.7200392876
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":1.7200392876
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.4286407218
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":1.2962126152
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.288518805
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLIG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.2075273909
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.1681564713
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.0941681249
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.80166356
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.80166356
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLKO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":2.3168437546
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.8956208276
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.8903809064
+            },
+            {
+                "Producto_ID":14,
+                "Producto_Nombre":"Tofu",
+                "Score":1.4691579794
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.4691579794
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":2.0492905904
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":2.0492905904
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":2.0256331002
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":2.0256331002
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":1.5530753956
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.4643945024
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":1.4643945024
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.3914245478
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.2980853198
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.2980853198
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.1878835933
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":1.1845445772
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.1277346667
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.120569883
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.120569883
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FURIB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":1.709119218
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":1.709119218
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.709119218
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":1.3038819453
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.3038819453
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GALED",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":1.4320272274
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":1.1736623696
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.1414099308
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":1.1321558072
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.0850005459
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GODOS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":1.7872499024
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.7638367182
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.7638367182
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.7638367182
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.7638367182
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GOURL",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":2.1660269773
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.7886139498
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":1.6745559438
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.3392442039
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":1.2971429163
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GREAL",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":2.2822201278
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":2.2822201278
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.8438656
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.8438656
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":1.843592534
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GROSR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.9723082038
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.9238079599
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":0.9238079599
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.7771980238
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.7771980238
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HANAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":2.2336160516
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":1.8030685804
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.7739849089
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.3642396049
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":1.3434374378
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HILAA",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":2.3459813495
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":2.2434260202
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":2.2434260202
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":2.2434260202
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":2.2434260202
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":1.143728532
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":1.1316128191
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.0997012248
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.8792418234
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":0.8792418234
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":2.3990194246
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.9047314528
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":1.4520616929
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.4520616929
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":1.4520616929
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ISLAT",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":52,
+                "Producto_Nombre":"Filo Mix",
+                "Score":1.7916477987
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":1.3877817624
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":1.3877817624
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.3829550113
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.3829550113
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"KOENE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":2.0077072491
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.9979734158
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.4988560803
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.4798696179
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":1.0123747189
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LACOR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.2314550019
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.1857849954
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.1733286721
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.1733286721
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":1.1733286721
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAMAI",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":1.7939226138
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.6515646814
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.2420458024
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.2420458024
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.2406481733
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAUGB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":1.4769840278
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.1289521892
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.128146298
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.0980103156
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.0980103156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAZYK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.2035548689
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.9726816082
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.9450900106
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.9450900106
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.8759939779
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LEHMS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":2.3628435436
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":1.9095502139
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.9095502139
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.9095502139
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":1.9095502139
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LETSS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":1.5100788446
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.1070969228
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":0.9937983827
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.9903822809
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.9260945872
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LILAS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":2.3577592436
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":2.3577592436
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":1.9179681838
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.9179681838
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":1.8415997195
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LINOD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":1.7401930067
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.7401930067
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.7270771443
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":1.3389803849
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":1.3389803849
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LONEP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.5391046721
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.220963829
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.220963829
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.2056784778
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.1548120609
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAGAA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.3130228456
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.3130228456
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.3130228456
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.3116054946
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.2781991966
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAISD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":1.3853464175
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.2868157403
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.2868157403
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.9840567121
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.9840567121
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MEREP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":2.4275342022
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.9728527597
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":1.9650096711
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.9547529948
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.9547529948
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MORGK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.2685263712
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":1.2685263712
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":1.2623019836
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":1.2623019836
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":1.2257339935
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"NORTS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.5311319938
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.5311319938
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.5311319938
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":1.3706469963
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":1.3706469963
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OCEAN",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.8693517576
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.7985743411
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.7569891303
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":0.7472215711
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.4199356193
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OLDWO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.3594303117
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.3011539395
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.3011539395
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.2624788913
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.2624788913
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OTTIK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":2.4058060146
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.9633858452
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":1.9201008008
+            },
+            {
+                "Producto_ID":44,
+                "Producto_Nombre":"Gula Malacca",
+                "Score":1.8929749914
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.8929749914
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PERIC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.7556437545
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.2531156271
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":1.2128516628
+            },
+            {
+                "Producto_ID":44,
+                "Producto_Nombre":"Gula Malacca",
+                "Score":0.932404776
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":0.8315135135
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PICCO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.6359796178
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":1.2405764748
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.2405764748
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.1882555085
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":1.1882555085
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PRINI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.011318472
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.011318472
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.011318472
+            },
+            {
+                "Producto_ID":37,
+                "Producto_Nombre":"Gravad lax",
+                "Score":0.9950226112
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":0.9077981227
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEDE",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.8118010439
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.8118010439
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.8118010439
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":1.4872619117
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.4814218305
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEEN",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":2.6473280586
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":2.1926466161
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":2.1702951898
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":1.6213906527
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.5997346714
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUICK",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":2.7182728575
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":2.7182728575
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":2.7182728575
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":2.2067751524
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":2.1693683204
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RANCH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.3343228198
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.3343228198
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.3343228198
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.0781091728
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.0073477987
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RATTC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":47,
+                "Producto_Nombre":"Zaanse koeken",
+                "Score":1.9697273633
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.5179385268
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.5179385268
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.4592029836
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":1.074126426
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"REGGC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":1.7848955737
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.7669569295
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.7669569295
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.405955906
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":1.3934716416
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":2.2645215077
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":2.2645215077
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.8592683137
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.8461112543
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":1.8430436169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICSU",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":2.1815869862
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":2.1815869862
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":1.6967391691
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.6967391691
+            },
+            {
+                "Producto_ID":22,
+                "Producto_Nombre":"Gustaf's Knäckebröd",
+                "Score":1.6018708343
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ROMEY",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.3639253106
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.3475093892
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.3475093892
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":1.3475093892
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.035325491
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SANTG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":1.6496227371
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.6496227371
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":1.62723533
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.6138205164
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.6138205164
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SAVEA",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":2.3438028807
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":2.3075643597
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":1.8115615265
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.8115615265
+            },
+            {
+                "Producto_ID":74,
+                "Producto_Nombre":"Longlife Tofu",
+                "Score":1.8115615265
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SEVES",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":1.8452777238
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":1.423799833
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.423799833
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.4178490803
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":1.4178490803
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SIMOB",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.6844066273
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":1.2994275957
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.2460520995
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":1.2460520995
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":1.2460520995
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPECD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":1.7082666689
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":1.3187950599
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":1.3141134552
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":0.9246418463
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.8675472902
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPLIR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":2.2322828843
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.8103739077
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.793697982
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.4330413393
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.351929678
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SUPRD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":2.1088503753
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":2.1021722884
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.9854828909
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.9854828909
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":1.6465179516
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THEBI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":1.5657589241
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.5529771625
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":1.1914665812
+            },
+            {
+                "Producto_ID":44,
+                "Producto_Nombre":"Gula Malacca",
+                "Score":1.1766109558
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":1.1694468603
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THECR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":2.1352219558
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.7070725339
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.5924298641
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.3286214591
+            },
+            {
+                "Producto_ID":54,
+                "Producto_Nombre":"Tourtière",
+                "Score":1.2660329519
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TOMSP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":1.0851109879
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":1.0810062723
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":1.078209325
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Score":1.0741046094
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":0.7346968145
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TORTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":2.246656613
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.8339520852
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":1.8002674376
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.8002674376
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":1.3875629098
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRADH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.6160724979
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":1.6160724979
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.6072708838
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.2281600863
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":1.2192013656
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRAIH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":1.3408821492
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.3104611323
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.9681255816
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":0.9681255816
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.9681255816
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VAFFE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":44,
+                "Producto_Nombre":"Gula Malacca",
+                "Score":1.7605992456
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.7506372748
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":1.3384294324
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":1.3384294324
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.3324498237
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VICTE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":1.7893660452
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.7893660452
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":1.4840622842
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.4314996394
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.4279728666
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VINET",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":1.1426378489
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":1.1379710868
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":1.1379710868
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.1379710868
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":1.0986032792
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WANDK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.6510418681
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":1.6362002395
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":1.6181154101
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":1.6181154101
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.6181154101
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WARTH",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.8590130822
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.8590130822
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Score":1.8590130822
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.8417336399
+            },
+            {
+                "Producto_ID":42,
+                "Producto_Nombre":"Singaporean Hokkien Fried Mee",
+                "Score":1.8176476868
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WELLI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":1.4060035468
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":1.4060035468
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.4060035468
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":1.200194806
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":1.086504086
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WHITC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":1.829224716
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":1.7587608294
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":1.4174187196
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.4174187196
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":1.4174187196
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WILMK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":1.9407365801
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":1.9407365801
+            },
+            {
+                "Producto_ID":14,
+                "Producto_Nombre":"Tofu",
+                "Score":1.4431612294
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":1.4431612294
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":1.4431612294
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WOLZA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Colaborativo",
+        "Recomendaciones":[
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":2.1442096452
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":1.7306891675
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":1.7306891675
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":1.7306891675
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":1.7306891675
+            }
+        ]
+    }
+]

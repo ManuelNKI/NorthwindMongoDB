@@ -1,0 +1,3295 @@
+[
+    {
+        "Cliente_ID":"ALFKI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANATR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANTON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"AROUT",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BERGS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6331168831
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5746753247
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLAUS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLONP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOLID",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BONAP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6331168831
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5909090909
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5584415584
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5454545455
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOTTM",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BSBEV",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CACTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CENTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CHOPS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7662337662
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"COMMI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CONSH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DRACD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DUMON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"EASTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ERNSH",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6136363636
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.3603896104
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FAMIA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLIG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLKO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FURIB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GALED",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GODOS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GOURL",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GREAL",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GROSR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HANAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HILAA",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6525974026
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5844155844
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ISLAT",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"KOENE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6753246753
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LACOR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAMAI",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6753246753
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAUGB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAZYK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LEHMS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LETSS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LILAS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6753246753
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LINOD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LONEP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAGAA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAISD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MEREP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5454545455
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.4902597403
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MORGK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"NORTS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OCEAN",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OLDWO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6753246753
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OTTIK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6331168831
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PERIC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PICCO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PRINI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEDE",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEEN",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUICK",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5844155844
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.4123376623
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.3603896104
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.3116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RANCH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RATTC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6525974026
+            },
+            {
+                "Producto_ID":61,
+                "Producto_Nombre":"Sirop d'érable",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.5194805195
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.4805194805
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"REGGC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6883116883
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICSU",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ROMEY",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SANTG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SAVEA",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6331168831
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SEVES",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SIMOB",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPECD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPLIR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SUPRD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THEBI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THECR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TOMSP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TORTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6785714286
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRADH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRAIH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VAFFE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7012987013
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VICTE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7662337662
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6818181818
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6655844156
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VINET",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WANDK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WARTH",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7987012987
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7922077922
+            },
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7207792208
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WELLI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WHITC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":76,
+                "Producto_Nombre":"Lakkalikööri",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.7435064935
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6590909091
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6558441558
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.6103896104
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WILMK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.961038961
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9480519481
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8668831169
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WOLZA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Conocimiento",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.987012987
+            },
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.9415584416
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8149350649
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Motivo":"Regla de negocio por valor y afinidad",
+                "Score":0.8116883117
+            }
+        ]
+    }
+]

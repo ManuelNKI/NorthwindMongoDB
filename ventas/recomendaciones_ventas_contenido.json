@@ -1,0 +1,2850 @@
+[
+    {
+        "Cliente_ID":"ALFKI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.6450154709
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.3721712687
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.3695310005
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.3692319477
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.3688426465
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANATR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":0.8354026697
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.5684128887
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.543889537
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.4702563145
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.4469293086
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ANTON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5574058599
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5409564764
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.5409256493
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.5253254519
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5220765304
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"AROUT",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5810231127
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.5582262856
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.5214891825
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.4447508632
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.4421292305
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BERGS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.5147980837
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4996979033
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.4996979033
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.4963128299
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.4211372401
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLAUS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.5819729321
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.5766499129
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.5225198751
+            },
+            {
+                "Producto_ID":48,
+                "Producto_Nombre":"Chocolade",
+                "Score":0.5035699262
+            },
+            {
+                "Producto_ID":50,
+                "Producto_Nombre":"Valkoinen suklaa",
+                "Score":0.4934850071
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BLONP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.581613238
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.4496631201
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.4046794121
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.3817818576
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.3809801841
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOLID",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.6669227864
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Score":0.5999453228
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5923429012
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.4768273969
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":0.4218284269
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BONAP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.5609026721
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.5558911694
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5113045282
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5113045282
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5085251992
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BOTTM",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.539113146
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.5389106286
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.5185143947
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.4208916219
+            },
+            {
+                "Producto_ID":48,
+                "Producto_Nombre":"Chocolade",
+                "Score":0.4150444174
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"BSBEV",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5923555084
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5923555084
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.5675036467
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":0.5572724816
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.5529629393
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CACTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":0.6037804459
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":0.5840250484
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.5779472782
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5624006624
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.5622312298
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CENTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.9956838502
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.9944086355
+            },
+            {
+                "Producto_ID":47,
+                "Producto_Nombre":"Zaanse koeken",
+                "Score":0.5681250536
+            },
+            {
+                "Producto_ID":3,
+                "Producto_Nombre":"Aniseed Syrup",
+                "Score":0.5665578316
+            },
+            {
+                "Producto_ID":48,
+                "Producto_Nombre":"Chocolade",
+                "Score":0.5568764546
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CHOPS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.5653956751
+            },
+            {
+                "Producto_ID":52,
+                "Producto_Nombre":"Filo Mix",
+                "Score":0.5259759014
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.395789641
+            },
+            {
+                "Producto_ID":22,
+                "Producto_Nombre":"Gustaf's Knäckebröd",
+                "Score":0.3887235014
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.3874536587
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"COMMI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.6195001451
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.5466519152
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.5254352033
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.5183637233
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.4866694656
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"CONSH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.6617627087
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.6513586948
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.648225076
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.6365764267
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.542586499
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DRACD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.6435084419
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5876167113
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.5724585594
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.5530780322
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.5083150991
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"DUMON",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.6733011881
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5533252162
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5497363336
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":0.5390340408
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.537465096
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"EASTC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.628630205
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.6046762651
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5478324343
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5478324343
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.4644195812
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ERNSH",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4955103357
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.4444450096
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.4384698123
+            },
+            {
+                "Producto_ID":77,
+                "Producto_Nombre":"Original Frankfurter grüne Soße",
+                "Score":0.4112862556
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.3838052003
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FAMIA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5788593987
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5776256707
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5429297455
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":0.5232117502
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.5133724507
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLIG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.6558011801
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.5505362466
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.433425552
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.430669679
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.408444244
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FOLKO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.6039985481
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.599538921
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.599538921
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.5234396536
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.4550280858
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.5755986755
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.4735763574
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":0.4530540646
+            },
+            {
+                "Producto_ID":45,
+                "Producto_Nombre":"Rogede sild",
+                "Score":0.4444553054
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4439297329
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":0.6394251235
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.6094107439
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.592030944
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5755211334
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.4773588183
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FRANS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.5882014932
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.538122802
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":0.5133360994
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.5030849001
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4619137622
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"FURIB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.7735093136
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.7621452347
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.7476327651
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.6442144414
+            },
+            {
+                "Producto_ID":15,
+                "Producto_Nombre":"Genen Shouyu",
+                "Score":0.5665760493
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GALED",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.6348833369
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":0.5884373867
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.5436906333
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5400028123
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.4509066211
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GODOS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.5367576024
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.5184416344
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.508642253
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.5062806375
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.492894333
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GOURL",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.6068066585
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.605899594
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.6054458004
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.597256796
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5187593123
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GREAL",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.8217078554
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.6808634153
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.5491951472
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.4738572548
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":0.4678158766
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"GROSR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.7337034091
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":0.6539022616
+            },
+            {
+                "Producto_ID":28,
+                "Producto_Nombre":"Rössle Sauerkraut",
+                "Score":0.5684839002
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5531889572
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.5315697712
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HANAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.5779725714
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.5777904485
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.568790108
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.5487079741
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.4705629508
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HILAA",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5435991433
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5435991433
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.4134333942
+            },
+            {
+                "Producto_ID":45,
+                "Producto_Nombre":"Rogede sild",
+                "Score":0.4004524478
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":0.367012662
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":0.6218720811
+            },
+            {
+                "Producto_ID":37,
+                "Producto_Nombre":"Gravad lax",
+                "Score":0.6210754156
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":0.5683275563
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.4618809145
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.4583234854
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"HUNGO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.4397798614
+            },
+            {
+                "Producto_ID":38,
+                "Producto_Nombre":"Côte de Blaye",
+                "Score":0.4216973038
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.4181737041
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":0.4089658825
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.3846284495
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ISLAT",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.6859107779
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.5381806004
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.4950126838
+            },
+            {
+                "Producto_ID":1,
+                "Producto_Nombre":"Chai",
+                "Score":0.4942722804
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":0.4843939901
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"KOENE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5762510674
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.5599682806
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.4807183998
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.4466921968
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.4310693113
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LACOR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5896557532
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.5896557532
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5896557532
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5851639631
+            },
+            {
+                "Producto_ID":50,
+                "Producto_Nombre":"Valkoinen suklaa",
+                "Score":0.528262314
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAMAI",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.6144587782
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5050932891
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.4466094907
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":0.4124805982
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.3928565067
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAUGB",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.7151105921
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":0.6255833813
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":0.5857112825
+            },
+            {
+                "Producto_ID":45,
+                "Producto_Nombre":"Rogede sild",
+                "Score":0.5548574311
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5505108348
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LAZYK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.7310992905
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.620208275
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.425967359
+            },
+            {
+                "Producto_ID":13,
+                "Producto_Nombre":"Konbu",
+                "Score":0.4214968436
+            },
+            {
+                "Producto_ID":45,
+                "Producto_Nombre":"Rogede sild",
+                "Score":0.4152126789
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LEHMS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.4928075484
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.4488015766
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4345620097
+            },
+            {
+                "Producto_ID":3,
+                "Producto_Nombre":"Aniseed Syrup",
+                "Score":0.3622529568
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.356986226
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LETSS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":55,
+                "Producto_Nombre":"Pâté chinois",
+                "Score":0.6050370498
+            },
+            {
+                "Producto_ID":3,
+                "Producto_Nombre":"Aniseed Syrup",
+                "Score":0.594293388
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.576334182
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.5626095417
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4798433001
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LILAS",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":0.5750629225
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.5661186071
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.4780511269
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.4377043496
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.4293931619
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LINOD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.6187037134
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5106407514
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5106407514
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":0.4622937997
+            },
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":0.4618986353
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"LONEP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.5995576515
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5715916066
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.4647543866
+            },
+            {
+                "Producto_ID":43,
+                "Producto_Nombre":"Ipoh Coffee",
+                "Score":0.4231048401
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.4096570119
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAGAA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.6537657919
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.6311079175
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.5304416338
+            },
+            {
+                "Producto_ID":23,
+                "Producto_Nombre":"Tunnbröd",
+                "Score":0.5233107428
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.4987740099
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MAISD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.570661536
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.527877311
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":0.5128136661
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":0.409499366
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.3989939218
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MEREP",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.594640396
+            },
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.512120968
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.5042135727
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.4736823049
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.459879086
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"MORGK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5907650755
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5402395829
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.5388340694
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4796582476
+            },
+            {
+                "Producto_ID":49,
+                "Producto_Nombre":"Maxilaku",
+                "Score":0.4441531184
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"NORTS",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.689352822
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.589174526
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":0.5050736863
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":0.5037531468
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4960946184
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OCEAN",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.5463771764
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.5325721309
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.5322480291
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.5317258313
+            },
+            {
+                "Producto_ID":3,
+                "Producto_Nombre":"Aniseed Syrup",
+                "Score":0.5307259176
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OLDWO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.5530417435
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.5278401053
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4867426518
+            },
+            {
+                "Producto_ID":53,
+                "Producto_Nombre":"Perth Pasties",
+                "Score":0.4807173689
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.4493553076
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"OTTIK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.5558476852
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.5531885332
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5300654425
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5300654425
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5103395018
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PERIC",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.6923265853
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.6842768258
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.6658374962
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.5518848963
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":0.5172105954
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PICCO",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.7261886194
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.6884082057
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.594258218
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.5725833137
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":0.5532834856
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"PRINI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.5723505693
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.5539427062
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.5523052744
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.5286111719
+            },
+            {
+                "Producto_ID":3,
+                "Producto_Nombre":"Aniseed Syrup",
+                "Score":0.4710878772
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEDE",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.7593143392
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.7375134165
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.7336907479
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.648869666
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.648869666
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUEEN",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5210726147
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.496217598
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.4689950822
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.4361019563
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.427298715
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"QUICK",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.482809045
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.482809045
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.4025765962
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.3901278698
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.3728854944
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RANCH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":56,
+                "Producto_Nombre":"Gnocchi di nonna Alice",
+                "Score":0.5879274796
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.4535369653
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":0.4478633999
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.434166364
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.4118998877
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RATTC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.6478650771
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.5514269334
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.4570633261
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":0.3988396315
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":0.3962814417
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"REGGC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5698222628
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.4599233919
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.4374359121
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.4298351256
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.4029922581
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICAR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.581135524
+            },
+            {
+                "Producto_ID":58,
+                "Producto_Nombre":"Escargots de Bourgogne",
+                "Score":0.5066790767
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.4240649754
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.4222942
+            },
+            {
+                "Producto_ID":50,
+                "Producto_Nombre":"Valkoinen suklaa",
+                "Score":0.418798604
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"RICSU",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.4435135138
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.4394300344
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.4324673348
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.3985117031
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.3799450461
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"ROMEY",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":46,
+                "Producto_Nombre":"Spegesild",
+                "Score":0.7544361055
+            },
+            {
+                "Producto_ID":58,
+                "Producto_Nombre":"Escargots de Bourgogne",
+                "Score":0.6427745114
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":0.6332984759
+            },
+            {
+                "Producto_ID":36,
+                "Producto_Nombre":"Inlagd Sill",
+                "Score":0.6081473293
+            },
+            {
+                "Producto_ID":41,
+                "Producto_Nombre":"Jack's New England Clam Chowder",
+                "Score":0.5972063155
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SANTG",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.4857229961
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.4853850429
+            },
+            {
+                "Producto_ID":51,
+                "Producto_Nombre":"Manjimup Dried Apples",
+                "Score":0.4594711572
+            },
+            {
+                "Producto_ID":63,
+                "Producto_Nombre":"Vegie-spread",
+                "Score":0.4198109037
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.404148015
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SAVEA",
+        "Perfil_Cliente":"3. Alto Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.4567922703
+            },
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.4550453947
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4535534514
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.4473326316
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.3643727937
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SEVES",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.531330849
+            },
+            {
+                "Producto_ID":73,
+                "Producto_Nombre":"Röd Kaviar",
+                "Score":0.4646504745
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.4545823762
+            },
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.4534305255
+            },
+            {
+                "Producto_ID":58,
+                "Producto_Nombre":"Escargots de Bourgogne",
+                "Score":0.4300835847
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SIMOB",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.8368367981
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.8017263436
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.7389079073
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.6323514529
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.5129707419
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPECD",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.6739404897
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.6386725264
+            },
+            {
+                "Producto_ID":12,
+                "Producto_Nombre":"Queso Manchego La Pastora",
+                "Score":0.5605952268
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.5327378964
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.5100773028
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SPLIR",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.6914844973
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.6103913003
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.5951017951
+            },
+            {
+                "Producto_ID":62,
+                "Producto_Nombre":"Tarte au sucre",
+                "Score":0.5338552186
+            },
+            {
+                "Producto_ID":17,
+                "Producto_Nombre":"Alice Mutton",
+                "Score":0.4944253235
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"SUPRD",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":0.5206026898
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5147223991
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.5147223991
+            },
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.4799861604
+            },
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.4207735254
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THEBI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":29,
+                "Producto_Nombre":"Thüringer Rostbratwurst",
+                "Score":0.7898710319
+            },
+            {
+                "Producto_ID":20,
+                "Producto_Nombre":"Sir Rodney's Marmalade",
+                "Score":0.7529395611
+            },
+            {
+                "Producto_ID":9,
+                "Producto_Nombre":"Mishi Kobe Niku",
+                "Score":0.7245281378
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.6316335087
+            },
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.5298635477
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"THECR",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":30,
+                "Producto_Nombre":"Nord-Ost Matjeshering",
+                "Score":0.5976816628
+            },
+            {
+                "Producto_ID":18,
+                "Producto_Nombre":"Carnarvon Tigers",
+                "Score":0.518685266
+            },
+            {
+                "Producto_ID":64,
+                "Producto_Nombre":"Wimmers gute Semmelknödel",
+                "Score":0.5124908456
+            },
+            {
+                "Producto_ID":8,
+                "Producto_Nombre":"Northwoods Cranberry Sauce",
+                "Score":0.4724579077
+            },
+            {
+                "Producto_ID":7,
+                "Producto_Nombre":"Uncle Bob's Organic Dried Pears",
+                "Score":0.4438201367
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TOMSP",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.621542692
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.5745422425
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.5696521854
+            },
+            {
+                "Producto_ID":50,
+                "Producto_Nombre":"Valkoinen suklaa",
+                "Score":0.563684363
+            },
+            {
+                "Producto_ID":70,
+                "Producto_Nombre":"Outback Lager",
+                "Score":0.510458807
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TORTU",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.4819796156
+            },
+            {
+                "Producto_ID":60,
+                "Producto_Nombre":"Camembert Pierrot",
+                "Score":0.4209964117
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":0.3785484148
+            },
+            {
+                "Producto_ID":50,
+                "Producto_Nombre":"Valkoinen suklaa",
+                "Score":0.3627640632
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.3556337555
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRADH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":59,
+                "Producto_Nombre":"Raclette Courdavault",
+                "Score":0.6353059293
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.4488141051
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.3744202787
+            },
+            {
+                "Producto_ID":27,
+                "Producto_Nombre":"Schoggi Schokolade",
+                "Score":0.372190322
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.3709530757
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"TRAIH",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":25,
+                "Producto_Nombre":"NuNuCa Nuß-Nougat-Creme",
+                "Score":0.6472716538
+            },
+            {
+                "Producto_ID":26,
+                "Producto_Nombre":"Gumbär Gummibärchen",
+                "Score":0.5302626043
+            },
+            {
+                "Producto_ID":24,
+                "Producto_Nombre":"Guaraná Fantástica",
+                "Score":0.4950764078
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4719460074
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.4719460074
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VAFFE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.5928561481
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5876338896
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.5745228739
+            },
+            {
+                "Producto_ID":4,
+                "Producto_Nombre":"Chef Anton's Cajun Seasoning",
+                "Score":0.571339178
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.5551640173
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VICTE",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.6176837265
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.6176837265
+            },
+            {
+                "Producto_ID":40,
+                "Producto_Nombre":"Boston Crab Meat",
+                "Score":0.5556653934
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.4783010412
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.4678853543
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"VINET",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.7167604979
+            },
+            {
+                "Producto_ID":31,
+                "Producto_Nombre":"Gorgonzola Telino",
+                "Score":0.6582240052
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5261919704
+            },
+            {
+                "Producto_ID":69,
+                "Producto_Nombre":"Gudbrandsdalsost",
+                "Score":0.5237927261
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.5147697819
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WANDK",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.6567564446
+            },
+            {
+                "Producto_ID":71,
+                "Producto_Nombre":"Flotemysost",
+                "Score":0.581108428
+            },
+            {
+                "Producto_ID":57,
+                "Producto_Nombre":"Ravioli Angelo",
+                "Score":0.4982749964
+            },
+            {
+                "Producto_ID":11,
+                "Producto_Nombre":"Queso Cabrales",
+                "Score":0.493391793
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.3988481007
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WARTH",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":33,
+                "Producto_Nombre":"Geitost",
+                "Score":0.6225964341
+            },
+            {
+                "Producto_ID":32,
+                "Producto_Nombre":"Mascarpone Fabioli",
+                "Score":0.5592210962
+            },
+            {
+                "Producto_ID":72,
+                "Producto_Nombre":"Mozzarella di Giovanni",
+                "Score":0.543549363
+            },
+            {
+                "Producto_ID":52,
+                "Producto_Nombre":"Filo Mix",
+                "Score":0.392125524
+            },
+            {
+                "Producto_ID":10,
+                "Producto_Nombre":"Ikura",
+                "Score":0.3645694026
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WELLI",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.6385427302
+            },
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.5541931125
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.5506361894
+            },
+            {
+                "Producto_ID":16,
+                "Producto_Nombre":"Pavlova",
+                "Score":0.508814553
+            },
+            {
+                "Producto_ID":75,
+                "Producto_Nombre":"Rhönbräu Klosterbier",
+                "Score":0.4629050834
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WHITC",
+        "Perfil_Cliente":"2. Valor Medio",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.5053120554
+            },
+            {
+                "Producto_ID":6,
+                "Producto_Nombre":"Grandma's Boysenberry Spread",
+                "Score":0.4922513903
+            },
+            {
+                "Producto_ID":5,
+                "Producto_Nombre":"Chef Anton's Gumbo Mix",
+                "Score":0.4888743522
+            },
+            {
+                "Producto_ID":65,
+                "Producto_Nombre":"Louisiana Fiery Hot Pepper Sauce",
+                "Score":0.4884763702
+            },
+            {
+                "Producto_ID":66,
+                "Producto_Nombre":"Louisiana Hot Spiced Okra",
+                "Score":0.4814469733
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WILMK",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":68,
+                "Producto_Nombre":"Scottish Longbreads",
+                "Score":0.6719144287
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.6035269492
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.6035269492
+            },
+            {
+                "Producto_ID":2,
+                "Producto_Nombre":"Chang",
+                "Score":0.5977999451
+            },
+            {
+                "Producto_ID":35,
+                "Producto_Nombre":"Steeleye Stout",
+                "Score":0.5877867942
+            }
+        ]
+    },
+    {
+        "Cliente_ID":"WOLZA",
+        "Perfil_Cliente":"1. Bajo Valor",
+        "Sistema":"Contenido",
+        "Recomendaciones":[
+            {
+                "Producto_ID":39,
+                "Producto_Nombre":"Chartreuse verte",
+                "Score":0.6007638162
+            },
+            {
+                "Producto_ID":19,
+                "Producto_Nombre":"Teatime Chocolate Biscuits",
+                "Score":0.4985431419
+            },
+            {
+                "Producto_ID":34,
+                "Producto_Nombre":"Sasquatch Ale",
+                "Score":0.4974340502
+            },
+            {
+                "Producto_ID":67,
+                "Producto_Nombre":"Laughing Lumberjack Lager",
+                "Score":0.4974340502
+            },
+            {
+                "Producto_ID":21,
+                "Producto_Nombre":"Sir Rodney's Scones",
+                "Score":0.4939709645
+            }
+        ]
+    }
+]

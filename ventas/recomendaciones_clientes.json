@@ -1,0 +1,3740 @@
+[
+    {
+        "Cliente_ID": "ALFKI",
+        "Compania": "Alfreds Futterkiste",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 174.0,
+        "Ingreso_Total": 4273.0,
+        "Diversidad_Productos": 11,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "ANATR",
+        "Compania": "Ana Trujillo Emparedados Y Helados",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 63.0,
+        "Ingreso_Total": 1402.95,
+        "Diversidad_Productos": 10,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "ANTON",
+        "Compania": "Antonio Moreno Taquería",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 359.0,
+        "Ingreso_Total": 7023.97,
+        "Diversidad_Productos": 15,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "AROUT",
+        "Compania": "Around The Horn",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 13,
+        "Volumen_Productos": 650.0,
+        "Ingreso_Total": 13390.65,
+        "Diversidad_Productos": 24,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BERGS",
+        "Compania": "Berglunds Snabbköp",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 18,
+        "Volumen_Productos": 1001.0,
+        "Ingreso_Total": 24927.59,
+        "Diversidad_Productos": 37,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BLAUS",
+        "Compania": "Blauer See Delikatessen",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 140.0,
+        "Ingreso_Total": 3239.8,
+        "Diversidad_Productos": 12,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BLONP",
+        "Compania": "Blondesddsl Père Et Fils",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 11,
+        "Volumen_Productos": 666.0,
+        "Ingreso_Total": 18534.08,
+        "Diversidad_Productos": 25,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            },
+            {
+                "Producto_ID": 69,
+                "Producto_Nombre": "Gudbrandsdalsost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 13494.96
+            },
+            {
+                "Producto_ID": 71,
+                "Producto_Nombre": "Flotemysost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 12700.06
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BOLID",
+        "Compania": "Bólido Comidas Preparadas",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 190.0,
+        "Ingreso_Total": 4232.85,
+        "Diversidad_Productos": 6,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BONAP",
+        "Compania": "Bon App'",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 17,
+        "Volumen_Productos": 980.0,
+        "Ingreso_Total": 21963.26,
+        "Diversidad_Productos": 34,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BOTTM",
+        "Compania": "Bottom-dollar Markets",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 956.0,
+        "Ingreso_Total": 20801.61,
+        "Diversidad_Productos": 27,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            },
+            {
+                "Producto_ID": 69,
+                "Producto_Nombre": "Gudbrandsdalsost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 13494.96
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "BSBEV",
+        "Compania": "B's Beverages",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 293.0,
+        "Ingreso_Total": 6089.9,
+        "Diversidad_Productos": 19,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5041.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "CACTU",
+        "Compania": "Cactus Comidas Para Llevar",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 115.0,
+        "Ingreso_Total": 1814.8,
+        "Diversidad_Productos": 11,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "CENTC",
+        "Compania": "Centro Comercial Moctezuma",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 1,
+        "Volumen_Productos": 11.0,
+        "Ingreso_Total": 100.8,
+        "Diversidad_Productos": 2,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "CHOPS",
+        "Compania": "Chop-suey Chinese",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 8,
+        "Volumen_Productos": 465.0,
+        "Ingreso_Total": 12348.88,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 7,
+                "Producto_Nombre": "Uncle Bob's Organic Dried Pears",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5656.5
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "COMMI",
+        "Compania": "Comércio Mineiro",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 133.0,
+        "Ingreso_Total": 3810.75,
+        "Diversidad_Productos": 9,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "CONSH",
+        "Compania": "Consolidated Holdings",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 87.0,
+        "Ingreso_Total": 1719.1,
+        "Diversidad_Productos": 7,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "DRACD",
+        "Compania": "Drachenblut Delikatessen",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 160.0,
+        "Ingreso_Total": 3763.21,
+        "Diversidad_Productos": 9,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "DUMON",
+        "Compania": "Du Monde Entier",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 80.0,
+        "Ingreso_Total": 1615.9,
+        "Diversidad_Productos": 9,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "EASTC",
+        "Compania": "Eastern Connection",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 8,
+        "Volumen_Productos": 569.0,
+        "Ingreso_Total": 14761.04,
+        "Diversidad_Productos": 19,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "ERNSH",
+        "Compania": "Ernst Handel",
+        "Cluster_ID": 2,
+        "Perfil_Cliente": "3. Alto Valor",
+        "Frecuencia_Compras": 30,
+        "Volumen_Productos": 4543.0,
+        "Ingreso_Total": 104874.98,
+        "Diversidad_Productos": 56,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 53,
+                "Producto_Nombre": "Perth Pasties",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 6084.56
+            },
+            {
+                "Producto_ID": 76,
+                "Producto_Nombre": "Lakkalikööri",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 3979.44
+            },
+            {
+                "Producto_ID": 1,
+                "Producto_Nombre": "Chai",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 3092.4
+            },
+            {
+                "Producto_ID": 68,
+                "Producto_Nombre": "Scottish Longbreads",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 2837.5
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 2668.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FAMIA",
+        "Compania": "Familia Arquibaldo",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 357.0,
+        "Ingreso_Total": 4107.55,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FOLIG",
+        "Compania": "Folies Gourmandes",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 354.0,
+        "Ingreso_Total": 11666.9,
+        "Diversidad_Productos": 15,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5549.9
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FOLKO",
+        "Compania": "Folk Och Fä Hb",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 19,
+        "Volumen_Productos": 1234.0,
+        "Ingreso_Total": 29567.57,
+        "Diversidad_Productos": 30,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FRANK",
+        "Compania": "Frankenversand",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 15,
+        "Volumen_Productos": 1525.0,
+        "Ingreso_Total": 26656.57,
+        "Diversidad_Productos": 33,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FRANR",
+        "Compania": "France Restauration",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 69.0,
+        "Ingreso_Total": 3172.16,
+        "Diversidad_Productos": 6,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FRANS",
+        "Compania": "Franchi S.P.A.",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 54.0,
+        "Ingreso_Total": 1545.7,
+        "Diversidad_Productos": 10,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "FURIB",
+        "Compania": "Furia Bacalhau E Frutos Do Mar",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 8,
+        "Volumen_Productos": 349.0,
+        "Ingreso_Total": 6427.43,
+        "Diversidad_Productos": 16,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "GALED",
+        "Compania": "Galería Del Gastrónomo",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 42.0,
+        "Ingreso_Total": 836.7,
+        "Diversidad_Productos": 8,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "GODOS",
+        "Compania": "Godos Cocina Típica",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 395.0,
+        "Ingreso_Total": 11446.36,
+        "Diversidad_Productos": 21,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 7,
+                "Producto_Nombre": "Uncle Bob's Organic Dried Pears",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5656.5
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "GOURL",
+        "Compania": "Gourmet Lanchonetes",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 9,
+        "Volumen_Productos": 315.0,
+        "Ingreso_Total": 8414.13,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5549.9
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "GREAL",
+        "Compania": "Great Lakes Food Market",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 11,
+        "Volumen_Productos": 345.0,
+        "Ingreso_Total": 18507.46,
+        "Diversidad_Productos": 20,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "GROSR",
+        "Compania": "Grosella-restaurante",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 2,
+        "Volumen_Productos": 34.0,
+        "Ingreso_Total": 1488.7,
+        "Diversidad_Productos": 4,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "HANAR",
+        "Compania": "Hanari Carnes",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 839.0,
+        "Ingreso_Total": 32841.37,
+        "Diversidad_Productos": 23,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "HILAA",
+        "Compania": "Hilarion-abastos",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 18,
+        "Volumen_Productos": 1096.0,
+        "Ingreso_Total": 22768.76,
+        "Diversidad_Productos": 33,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "HUNGC",
+        "Compania": "Hungry Coyote Import Store",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 122.0,
+        "Ingreso_Total": 3063.2,
+        "Diversidad_Productos": 8,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "HUNGO",
+        "Compania": "Hungry Owl All-night Grocers",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 19,
+        "Volumen_Productos": 1684.0,
+        "Ingreso_Total": 49979.91,
+        "Diversidad_Productos": 36,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            },
+            {
+                "Producto_ID": 69,
+                "Producto_Nombre": "Gudbrandsdalsost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 13494.96
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "ISLAT",
+        "Compania": "Island Trading",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 295.0,
+        "Ingreso_Total": 6146.3,
+        "Diversidad_Productos": 19,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 7,
+                "Producto_Nombre": "Uncle Bob's Organic Dried Pears",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5656.5
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "KOENE",
+        "Compania": "Königlich Essen",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 903.0,
+        "Ingreso_Total": 30908.39,
+        "Diversidad_Productos": 29,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LACOR",
+        "Compania": "La Corne D'abondance",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 83.0,
+        "Ingreso_Total": 1992.05,
+        "Diversidad_Productos": 11,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LAMAI",
+        "Compania": "La Maison D'asie",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 442.0,
+        "Ingreso_Total": 9328.2,
+        "Diversidad_Productos": 26,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LAUGB",
+        "Compania": "Laughing Bacchus Wine Cellars",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 62.0,
+        "Ingreso_Total": 522.5,
+        "Diversidad_Productos": 8,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LAZYK",
+        "Compania": "Lazy K Kountry Store",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 2,
+        "Volumen_Productos": 20.0,
+        "Ingreso_Total": 357.0,
+        "Diversidad_Productos": 2,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LEHMS",
+        "Compania": "Lehmanns Marktstand",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 15,
+        "Volumen_Productos": 794.0,
+        "Ingreso_Total": 19261.42,
+        "Diversidad_Productos": 31,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LETSS",
+        "Compania": "Let's Stop N Shop",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 181.0,
+        "Ingreso_Total": 3076.47,
+        "Diversidad_Productos": 10,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LILAS",
+        "Compania": "Lila-supermercado",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 836.0,
+        "Ingreso_Total": 16076.6,
+        "Diversidad_Productos": 28,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LINOD",
+        "Compania": "Lino-delicateses",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 12,
+        "Volumen_Productos": 970.0,
+        "Ingreso_Total": 16476.58,
+        "Diversidad_Productos": 26,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "LONEP",
+        "Compania": "Lonesome Pine Restaurant",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 8,
+        "Volumen_Productos": 134.0,
+        "Ingreso_Total": 4258.6,
+        "Diversidad_Productos": 13,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            },
+            {
+                "Producto_ID": 7,
+                "Producto_Nombre": "Uncle Bob's Organic Dried Pears",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5656.5
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 5549.9
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "MAGAA",
+        "Compania": "Magazzini Alimentari Riuniti",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 433.0,
+        "Ingreso_Total": 7176.22,
+        "Diversidad_Productos": 19,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "MAISD",
+        "Compania": "Maison Dewey",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 320.0,
+        "Ingreso_Total": 9736.07,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "MEREP",
+        "Compania": "Mère Paillarde",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 13,
+        "Volumen_Productos": 966.0,
+        "Ingreso_Total": 28872.2,
+        "Diversidad_Productos": 27,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "MORGK",
+        "Compania": "Morgenstern Gesundkost",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 172.0,
+        "Ingreso_Total": 5042.2,
+        "Diversidad_Productos": 10,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "NORTS",
+        "Compania": "North/south",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 30.0,
+        "Ingreso_Total": 649.0,
+        "Diversidad_Productos": 5,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "OCEAN",
+        "Compania": "Océano Atlántico Ltda.",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 132.0,
+        "Ingreso_Total": 3460.2,
+        "Diversidad_Productos": 11,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "OLDWO",
+        "Compania": "Old World Delicatessen",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 603.0,
+        "Ingreso_Total": 15177.47,
+        "Diversidad_Productos": 20,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "OTTIK",
+        "Compania": "Ottilies Käseladen",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 639.0,
+        "Ingreso_Total": 12496.2,
+        "Diversidad_Productos": 24,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "PERIC",
+        "Compania": "Pericles Comidas Clásicas",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 208.0,
+        "Ingreso_Total": 4242.2,
+        "Diversidad_Productos": 14,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "PICCO",
+        "Compania": "Piccolo Und Mehr",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 624.0,
+        "Ingreso_Total": 23128.86,
+        "Diversidad_Productos": 20,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "PRINI",
+        "Compania": "Princesa Isabel Vinhos",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 184.0,
+        "Ingreso_Total": 5044.94,
+        "Diversidad_Productos": 9,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "QUEDE",
+        "Compania": "Que Delícia",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 9,
+        "Volumen_Productos": 394.0,
+        "Ingreso_Total": 6664.81,
+        "Diversidad_Productos": 18,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "QUEEN",
+        "Compania": "Queen Cozinha",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 13,
+        "Volumen_Productos": 1031.0,
+        "Ingreso_Total": 25717.5,
+        "Diversidad_Productos": 33,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "QUICK",
+        "Compania": "Quick-stop",
+        "Cluster_ID": 2,
+        "Perfil_Cliente": "3. Alto Valor",
+        "Frecuencia_Compras": 28,
+        "Volumen_Productos": 3961.0,
+        "Ingreso_Total": 110277.32,
+        "Diversidad_Productos": 49,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 11122.8
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 8075.0
+            },
+            {
+                "Producto_ID": 12,
+                "Producto_Nombre": "Queso Manchego La Pastora",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 6862.8
+            },
+            {
+                "Producto_ID": 63,
+                "Producto_Nombre": "Vegie-spread",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 6204.8
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 5600.28
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "RANCH",
+        "Compania": "Rancho Grande",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 92.0,
+        "Ingreso_Total": 2844.1,
+        "Diversidad_Productos": 12,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "RATTC",
+        "Compania": "Rattlesnake Canyon Grocery",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 18,
+        "Volumen_Productos": 1383.0,
+        "Ingreso_Total": 51097.79,
+        "Diversidad_Productos": 45,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            },
+            {
+                "Producto_ID": 28,
+                "Producto_Nombre": "Rössle Sauerkraut",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15055.36
+            },
+            {
+                "Producto_ID": 69,
+                "Producto_Nombre": "Gudbrandsdalsost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 13494.96
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "REGGC",
+        "Compania": "Reggiani Caseifici",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 12,
+        "Volumen_Productos": 335.0,
+        "Ingreso_Total": 7048.24,
+        "Diversidad_Productos": 20,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "RICAR",
+        "Compania": "Ricardo Adocicados",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 11,
+        "Volumen_Productos": 660.0,
+        "Ingreso_Total": 12450.81,
+        "Diversidad_Productos": 21,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "RICSU",
+        "Compania": "Richter Supermarkt",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 810.0,
+        "Ingreso_Total": 19343.79,
+        "Diversidad_Productos": 26,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "ROMEY",
+        "Compania": "Romero Y Tomillo",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 91.0,
+        "Ingreso_Total": 1467.29,
+        "Diversidad_Productos": 12,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SANTG",
+        "Compania": "Santé Gourmet",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 161.0,
+        "Ingreso_Total": 5735.15,
+        "Diversidad_Productos": 15,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SAVEA",
+        "Compania": "Save-a-lot Markets",
+        "Cluster_ID": 2,
+        "Perfil_Cliente": "3. Alto Valor",
+        "Frecuencia_Compras": 31,
+        "Volumen_Productos": 4958.0,
+        "Ingreso_Total": 104361.94,
+        "Diversidad_Productos": 53,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 26929.7
+            },
+            {
+                "Producto_ID": 27,
+                "Producto_Nombre": "Schoggi Schokolade",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 6585.0
+            },
+            {
+                "Producto_ID": 20,
+                "Producto_Nombre": "Sir Rodney's Marmalade",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 5913.0
+            },
+            {
+                "Producto_ID": 39,
+                "Producto_Nombre": "Chartreuse verte",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 4983.84
+            },
+            {
+                "Producto_ID": 65,
+                "Producto_Nombre": "Louisiana Fiery Hot Pepper Sauce",
+                "Motivo": "Popular en el segmento 3. Alto Valor",
+                "Score_Ingreso_Neto": 4219.35
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SEVES",
+        "Compania": "Seven Seas Imports",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 9,
+        "Volumen_Productos": 818.0,
+        "Ingreso_Total": 16215.33,
+        "Diversidad_Productos": 23,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SIMOB",
+        "Compania": "Simons Bistro",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 378.0,
+        "Ingreso_Total": 16817.11,
+        "Diversidad_Productos": 15,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SPECD",
+        "Compania": "Spécialités Du Monde",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 48.0,
+        "Ingreso_Total": 2423.35,
+        "Diversidad_Productos": 6,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SPLIR",
+        "Compania": "Split Rail Beer & Ale",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 9,
+        "Volumen_Productos": 327.0,
+        "Ingreso_Total": 11441.63,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 72,
+                "Producto_Nombre": "Mozzarella di Giovanni",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15329.05
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "SUPRD",
+        "Compania": "Suprêmes Délices",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 12,
+        "Volumen_Productos": 1072.0,
+        "Ingreso_Total": 24088.78,
+        "Diversidad_Productos": 31,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "THEBI",
+        "Compania": "The Big Cheese",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 4,
+        "Volumen_Productos": 46.0,
+        "Ingreso_Total": 3361.0,
+        "Diversidad_Productos": 7,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "THECR",
+        "Compania": "The Cracker Box",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 59.0,
+        "Ingreso_Total": 1947.24,
+        "Diversidad_Productos": 8,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "TOMSP",
+        "Compania": "Toms Spezialitäten",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 253.0,
+        "Ingreso_Total": 4778.14,
+        "Diversidad_Productos": 11,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "TORTU",
+        "Compania": "Tortuga Restaurante",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 384.0,
+        "Ingreso_Total": 10812.15,
+        "Diversidad_Productos": 24,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 7527.6
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "TRADH",
+        "Compania": "Tradição Hipermercados",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 6,
+        "Volumen_Productos": 251.0,
+        "Ingreso_Total": 6850.66,
+        "Diversidad_Productos": 13,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "TRAIH",
+        "Compania": "Trail's Head Gourmet Provisioners",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 3,
+        "Volumen_Productos": 89.0,
+        "Ingreso_Total": 1571.2,
+        "Diversidad_Productos": 8,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "VAFFE",
+        "Compania": "Vaffeljernet",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 11,
+        "Volumen_Productos": 792.0,
+        "Ingreso_Total": 15843.92,
+        "Diversidad_Productos": 23,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "VICTE",
+        "Compania": "Victuailles En Stock",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 434.0,
+        "Ingreso_Total": 9182.43,
+        "Diversidad_Productos": 22,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 24252.36
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "VINET",
+        "Compania": "Vins Et Alcools Chevalier",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 5,
+        "Volumen_Productos": 98.0,
+        "Ingreso_Total": 1480.0,
+        "Diversidad_Productos": 9,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WANDK",
+        "Compania": "Die Wandernde Kuh",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 10,
+        "Volumen_Productos": 492.0,
+        "Ingreso_Total": 9588.43,
+        "Diversidad_Productos": 22,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 41526.65
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WARTH",
+        "Compania": "Wartian Herkku",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 15,
+        "Volumen_Productos": 737.0,
+        "Ingreso_Total": 15648.7,
+        "Diversidad_Productos": 28,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 103927.04
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 28194.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 17,
+                "Producto_Nombre": "Alice Mutton",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18603.78
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 16021.88
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WELLI",
+        "Compania": "Wellington Importadora",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 9,
+        "Volumen_Productos": 267.0,
+        "Ingreso_Total": 6068.2,
+        "Diversidad_Productos": 16,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 62,
+                "Producto_Nombre": "Tarte au sucre",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 8417.56
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WHITC",
+        "Compania": "White Clover Markets",
+        "Cluster_ID": 0,
+        "Perfil_Cliente": "2. Valor Medio",
+        "Frecuencia_Compras": 14,
+        "Volumen_Productos": 1063.0,
+        "Ingreso_Total": 27363.6,
+        "Diversidad_Productos": 32,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 48492.98
+            },
+            {
+                "Producto_ID": 60,
+                "Producto_Nombre": "Camembert Pierrot",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 23453.88
+            },
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 18850.51
+            },
+            {
+                "Producto_ID": 43,
+                "Producto_Nombre": "Ipoh Coffee",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 15308.8
+            },
+            {
+                "Producto_ID": 71,
+                "Producto_Nombre": "Flotemysost",
+                "Motivo": "Popular en el segmento 2. Valor Medio",
+                "Score_Ingreso_Neto": 12700.06
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WILMK",
+        "Compania": "Wilman Kala",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 148.0,
+        "Ingreso_Total": 3161.35,
+        "Diversidad_Productos": 17,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 51,
+                "Producto_Nombre": "Manjimup Dried Apples",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12167.74
+            },
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    },
+    {
+        "Cliente_ID": "WOLZA",
+        "Compania": "Wolski  Zajazd",
+        "Cluster_ID": 1,
+        "Perfil_Cliente": "1. Bajo Valor",
+        "Frecuencia_Compras": 7,
+        "Volumen_Productos": 205.0,
+        "Ingreso_Total": 3531.95,
+        "Diversidad_Productos": 14,
+        "Recomendaciones": [
+            {
+                "Producto_ID": 29,
+                "Producto_Nombre": "Thüringer Rostbratwurst",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 12080.3
+            },
+            {
+                "Producto_ID": 59,
+                "Producto_Nombre": "Raclette Courdavault",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 11259.05
+            },
+            {
+                "Producto_ID": 38,
+                "Producto_Nombre": "Côte de Blaye",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10540.0
+            },
+            {
+                "Producto_ID": 56,
+                "Producto_Nombre": "Gnocchi di nonna Alice",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 10265.7
+            },
+            {
+                "Producto_ID": 18,
+                "Producto_Nombre": "Carnarvon Tigers",
+                "Motivo": "Popular en el segmento 1. Bajo Valor",
+                "Score_Ingreso_Neto": 9200.0
+            }
+        ]
+    }
+]

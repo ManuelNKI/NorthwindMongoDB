@@ -1,0 +1,2928 @@
+[
+    {
+        "Inventario_ID": 1,
+        "Metricas_Stock": {
+            "Stock_Actual": 39,
+            "Capital_Inmovilizado": 702.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 1,
+            "Producto_Nombre": "Chai",
+            "Precio_Actual": 18.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 1,
+                "Proveedor_Nombre": "Exotic Liquids",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 44,
+                    "Pais": "UK",
+                    "Ciudad": "London",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 2,
+        "Metricas_Stock": {
+            "Stock_Actual": 17,
+            "Capital_Inmovilizado": 323.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 40
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 2,
+            "Producto_Nombre": "Chang",
+            "Precio_Actual": 19.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 1,
+                "Proveedor_Nombre": "Exotic Liquids",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 44,
+                    "Pais": "UK",
+                    "Ciudad": "London",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 3,
+        "Metricas_Stock": {
+            "Stock_Actual": 13,
+            "Capital_Inmovilizado": 130.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 70
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 3,
+            "Producto_Nombre": "Aniseed Syrup",
+            "Precio_Actual": 10.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 1,
+                "Proveedor_Nombre": "Exotic Liquids",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 44,
+                    "Pais": "UK",
+                    "Ciudad": "London",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 4,
+        "Metricas_Stock": {
+            "Stock_Actual": 53,
+            "Capital_Inmovilizado": 1166.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 4,
+            "Producto_Nombre": "Chef Anton's Cajun Seasoning",
+            "Precio_Actual": 22.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 2,
+                "Proveedor_Nombre": "New Orleans Cajun Delights",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 59,
+                    "Pais": "USA",
+                    "Ciudad": "New Orleans",
+                    "Estado": "LA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 5,
+        "Metricas_Stock": {
+            "Stock_Actual": 0,
+            "Capital_Inmovilizado": 0.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 5,
+            "Producto_Nombre": "Chef Anton's Gumbo Mix",
+            "Precio_Actual": 21.35,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 2,
+                "Proveedor_Nombre": "New Orleans Cajun Delights",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 59,
+                    "Pais": "USA",
+                    "Ciudad": "New Orleans",
+                    "Estado": "LA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 6,
+        "Metricas_Stock": {
+            "Stock_Actual": 120,
+            "Capital_Inmovilizado": 3000.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 6,
+            "Producto_Nombre": "Grandma's Boysenberry Spread",
+            "Precio_Actual": 25.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 3,
+                "Proveedor_Nombre": "Grandma Kelly's Homestead",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 4,
+                    "Pais": "USA",
+                    "Ciudad": "Ann Arbor",
+                    "Estado": "MI"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 7,
+        "Metricas_Stock": {
+            "Stock_Actual": 15,
+            "Capital_Inmovilizado": 450.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 7,
+            "Producto_Nombre": "Uncle Bob's Organic Dried Pears",
+            "Precio_Actual": 30.0,
+            "Categoria": {
+                "Categoria_ID": 7,
+                "Categoria_Nombre": "Produce"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 3,
+                "Proveedor_Nombre": "Grandma Kelly's Homestead",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 4,
+                    "Pais": "USA",
+                    "Ciudad": "Ann Arbor",
+                    "Estado": "MI"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 8,
+        "Metricas_Stock": {
+            "Stock_Actual": 6,
+            "Capital_Inmovilizado": 240.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 8,
+            "Producto_Nombre": "Northwoods Cranberry Sauce",
+            "Precio_Actual": 40.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 3,
+                "Proveedor_Nombre": "Grandma Kelly's Homestead",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 4,
+                    "Pais": "USA",
+                    "Ciudad": "Ann Arbor",
+                    "Estado": "MI"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 9,
+        "Metricas_Stock": {
+            "Stock_Actual": 29,
+            "Capital_Inmovilizado": 2813.0,
+            "Dias_Inactividad": 72,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 9,
+            "Producto_Nombre": "Mishi Kobe Niku",
+            "Precio_Actual": 97.0,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 4,
+                "Proveedor_Nombre": "Tokyo Traders",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 88,
+                    "Pais": "Japan",
+                    "Ciudad": "Tokyo",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 10,
+        "Metricas_Stock": {
+            "Stock_Actual": 31,
+            "Capital_Inmovilizado": 961.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 10,
+            "Producto_Nombre": "Ikura",
+            "Precio_Actual": 31.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 4,
+                "Proveedor_Nombre": "Tokyo Traders",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 88,
+                    "Pais": "Japan",
+                    "Ciudad": "Tokyo",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 11,
+        "Metricas_Stock": {
+            "Stock_Actual": 22,
+            "Capital_Inmovilizado": 462.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 30
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 11,
+            "Producto_Nombre": "Queso Cabrales",
+            "Precio_Actual": 21.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 5,
+                "Proveedor_Nombre": "Cooperativa De Quesos 'las Cabras'",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 62,
+                    "Pais": "Spain",
+                    "Ciudad": "Oviedo",
+                    "Estado": "Asturias"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 12,
+        "Metricas_Stock": {
+            "Stock_Actual": 86,
+            "Capital_Inmovilizado": 3268.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 12,
+            "Producto_Nombre": "Queso Manchego La Pastora",
+            "Precio_Actual": 38.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 5,
+                "Proveedor_Nombre": "Cooperativa De Quesos 'las Cabras'",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 62,
+                    "Pais": "Spain",
+                    "Ciudad": "Oviedo",
+                    "Estado": "Asturias"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 13,
+        "Metricas_Stock": {
+            "Stock_Actual": 24,
+            "Capital_Inmovilizado": 144.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 13,
+            "Producto_Nombre": "Konbu",
+            "Precio_Actual": 6.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 6,
+                "Proveedor_Nombre": "Mayumi's",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 60,
+                    "Pais": "Japan",
+                    "Ciudad": "Osaka",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 14,
+        "Metricas_Stock": {
+            "Stock_Actual": 35,
+            "Capital_Inmovilizado": 813.75,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 14,
+            "Producto_Nombre": "Tofu",
+            "Precio_Actual": 23.25,
+            "Categoria": {
+                "Categoria_ID": 7,
+                "Categoria_Nombre": "Produce"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 6,
+                "Proveedor_Nombre": "Mayumi's",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 60,
+                    "Pais": "Japan",
+                    "Ciudad": "Osaka",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 15,
+        "Metricas_Stock": {
+            "Stock_Actual": 39,
+            "Capital_Inmovilizado": 604.5,
+            "Dias_Inactividad": 213,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 15,
+            "Producto_Nombre": "Genen Shouyu",
+            "Precio_Actual": 15.5,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 6,
+                "Proveedor_Nombre": "Mayumi's",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 60,
+                    "Pais": "Japan",
+                    "Ciudad": "Osaka",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 16,
+        "Metricas_Stock": {
+            "Stock_Actual": 29,
+            "Capital_Inmovilizado": 506.05,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 16,
+            "Producto_Nombre": "Pavlova",
+            "Precio_Actual": 17.45,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 7,
+                "Proveedor_Nombre": "Pavlova, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 52,
+                    "Pais": "Australia",
+                    "Ciudad": "Melbourne",
+                    "Estado": "Victoria"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 17,
+        "Metricas_Stock": {
+            "Stock_Actual": 0,
+            "Capital_Inmovilizado": 0.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 17,
+            "Producto_Nombre": "Alice Mutton",
+            "Precio_Actual": 39.0,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 7,
+                "Proveedor_Nombre": "Pavlova, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 52,
+                    "Pais": "Australia",
+                    "Ciudad": "Melbourne",
+                    "Estado": "Victoria"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 18,
+        "Metricas_Stock": {
+            "Stock_Actual": 42,
+            "Capital_Inmovilizado": 2625.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 18,
+            "Producto_Nombre": "Carnarvon Tigers",
+            "Precio_Actual": 62.5,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 7,
+                "Proveedor_Nombre": "Pavlova, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 52,
+                    "Pais": "Australia",
+                    "Ciudad": "Melbourne",
+                    "Estado": "Victoria"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 19,
+        "Metricas_Stock": {
+            "Stock_Actual": 25,
+            "Capital_Inmovilizado": 230.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 19,
+            "Producto_Nombre": "Teatime Chocolate Biscuits",
+            "Precio_Actual": 9.2,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 8,
+                "Proveedor_Nombre": "Specialty Biscuits, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 49,
+                    "Pais": "UK",
+                    "Ciudad": "Manchester",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 20,
+        "Metricas_Stock": {
+            "Stock_Actual": 40,
+            "Capital_Inmovilizado": 3240.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 20,
+            "Producto_Nombre": "Sir Rodney's Marmalade",
+            "Precio_Actual": 81.0,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 8,
+                "Proveedor_Nombre": "Specialty Biscuits, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 49,
+                    "Pais": "UK",
+                    "Ciudad": "Manchester",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 21,
+        "Metricas_Stock": {
+            "Stock_Actual": 3,
+            "Capital_Inmovilizado": 30.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 40
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 21,
+            "Producto_Nombre": "Sir Rodney's Scones",
+            "Precio_Actual": 10.0,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 8,
+                "Proveedor_Nombre": "Specialty Biscuits, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 49,
+                    "Pais": "UK",
+                    "Ciudad": "Manchester",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 22,
+        "Metricas_Stock": {
+            "Stock_Actual": 104,
+            "Capital_Inmovilizado": 2184.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 22,
+            "Producto_Nombre": "Gustaf's Knäckebröd",
+            "Precio_Actual": 21.0,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 9,
+                "Proveedor_Nombre": "Pb Knäckebröd Ab",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 32,
+                    "Pais": "Sweden",
+                    "Ciudad": "Göteborg",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 23,
+        "Metricas_Stock": {
+            "Stock_Actual": 61,
+            "Capital_Inmovilizado": 549.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 23,
+            "Producto_Nombre": "Tunnbröd",
+            "Precio_Actual": 9.0,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 9,
+                "Proveedor_Nombre": "Pb Knäckebröd Ab",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 32,
+                    "Pais": "Sweden",
+                    "Ciudad": "Göteborg",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 24,
+        "Metricas_Stock": {
+            "Stock_Actual": 20,
+            "Capital_Inmovilizado": 90.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 24,
+            "Producto_Nombre": "Guaraná Fantástica",
+            "Precio_Actual": 4.5,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 10,
+                "Proveedor_Nombre": "Refrescos Americanas Ltda",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 76,
+                    "Pais": "Desconocido",
+                    "Ciudad": "Desconocida",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 25,
+        "Metricas_Stock": {
+            "Stock_Actual": 76,
+            "Capital_Inmovilizado": 1064.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 25,
+            "Producto_Nombre": "NuNuCa Nuß-Nougat-Creme",
+            "Precio_Actual": 14.0,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 11,
+                "Proveedor_Nombre": "Heli Süßwaren Gmbh & Co. Kg",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 11,
+                    "Pais": "Germany",
+                    "Ciudad": "Berlin",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 26,
+        "Metricas_Stock": {
+            "Stock_Actual": 15,
+            "Capital_Inmovilizado": 468.45,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 26,
+            "Producto_Nombre": "Gumbär Gummibärchen",
+            "Precio_Actual": 31.23,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 11,
+                "Proveedor_Nombre": "Heli Süßwaren Gmbh & Co. Kg",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 11,
+                    "Pais": "Germany",
+                    "Ciudad": "Berlin",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 27,
+        "Metricas_Stock": {
+            "Stock_Actual": 49,
+            "Capital_Inmovilizado": 2151.1,
+            "Dias_Inactividad": 10,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 27,
+            "Producto_Nombre": "Schoggi Schokolade",
+            "Precio_Actual": 43.9,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 11,
+                "Proveedor_Nombre": "Heli Süßwaren Gmbh & Co. Kg",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 11,
+                    "Pais": "Germany",
+                    "Ciudad": "Berlin",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 28,
+        "Metricas_Stock": {
+            "Stock_Actual": 26,
+            "Capital_Inmovilizado": 1185.6,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 28,
+            "Producto_Nombre": "Rössle Sauerkraut",
+            "Precio_Actual": 45.6,
+            "Categoria": {
+                "Categoria_ID": 7,
+                "Categoria_Nombre": "Produce"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 12,
+                "Proveedor_Nombre": "Plutzer Lebensmittelgroßmärkte Ag",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 29,
+                    "Pais": "Germany",
+                    "Ciudad": "Frankfurt",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 29,
+        "Metricas_Stock": {
+            "Stock_Actual": 0,
+            "Capital_Inmovilizado": 0.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 29,
+            "Producto_Nombre": "Thüringer Rostbratwurst",
+            "Precio_Actual": 123.79,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 12,
+                "Proveedor_Nombre": "Plutzer Lebensmittelgroßmärkte Ag",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 29,
+                    "Pais": "Germany",
+                    "Ciudad": "Frankfurt",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 30,
+        "Metricas_Stock": {
+            "Stock_Actual": 10,
+            "Capital_Inmovilizado": 258.9,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 30,
+            "Producto_Nombre": "Nord-Ost Matjeshering",
+            "Precio_Actual": 25.89,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 13,
+                "Proveedor_Nombre": "Nord-ost-fisch Handelsgesellschaft Mbh",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 26,
+                    "Pais": "Germany",
+                    "Ciudad": "Cuxhaven",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 31,
+        "Metricas_Stock": {
+            "Stock_Actual": 0,
+            "Capital_Inmovilizado": 0.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 70
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 31,
+            "Producto_Nombre": "Gorgonzola Telino",
+            "Precio_Actual": 12.5,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 14,
+                "Proveedor_Nombre": "Formaggi Fortini S.R.L.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 65,
+                    "Pais": "Italy",
+                    "Ciudad": "Ravenna",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 32,
+        "Metricas_Stock": {
+            "Stock_Actual": 9,
+            "Capital_Inmovilizado": 288.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 40
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 32,
+            "Producto_Nombre": "Mascarpone Fabioli",
+            "Precio_Actual": 32.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 14,
+                "Proveedor_Nombre": "Formaggi Fortini S.R.L.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 65,
+                    "Pais": "Italy",
+                    "Ciudad": "Ravenna",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 33,
+        "Metricas_Stock": {
+            "Stock_Actual": 112,
+            "Capital_Inmovilizado": 280.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 33,
+            "Producto_Nombre": "Geitost",
+            "Precio_Actual": 2.5,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 15,
+                "Proveedor_Nombre": "Norske Meierier",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 75,
+                    "Pais": "Norway",
+                    "Ciudad": "Sandvika",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 34,
+        "Metricas_Stock": {
+            "Stock_Actual": 111,
+            "Capital_Inmovilizado": 1554.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 34,
+            "Producto_Nombre": "Sasquatch Ale",
+            "Precio_Actual": 14.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 16,
+                "Proveedor_Nombre": "Bigfoot Breweries",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 9,
+                    "Pais": "USA",
+                    "Ciudad": "Bend",
+                    "Estado": "OR"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 35,
+        "Metricas_Stock": {
+            "Stock_Actual": 20,
+            "Capital_Inmovilizado": 360.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 35,
+            "Producto_Nombre": "Steeleye Stout",
+            "Precio_Actual": 18.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 16,
+                "Proveedor_Nombre": "Bigfoot Breweries",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 9,
+                    "Pais": "USA",
+                    "Ciudad": "Bend",
+                    "Estado": "OR"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 36,
+        "Metricas_Stock": {
+            "Stock_Actual": 112,
+            "Capital_Inmovilizado": 2128.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 36,
+            "Producto_Nombre": "Inlagd Sill",
+            "Precio_Actual": 19.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 17,
+                "Proveedor_Nombre": "Svensk Sjöföda Ab",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 83,
+                    "Pais": "Sweden",
+                    "Ciudad": "Stockholm",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 37,
+        "Metricas_Stock": {
+            "Stock_Actual": 11,
+            "Capital_Inmovilizado": 286.0,
+            "Dias_Inactividad": 16,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 50
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 37,
+            "Producto_Nombre": "Gravad lax",
+            "Precio_Actual": 26.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 17,
+                "Proveedor_Nombre": "Svensk Sjöföda Ab",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 83,
+                    "Pais": "Sweden",
+                    "Ciudad": "Stockholm",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 38,
+        "Metricas_Stock": {
+            "Stock_Actual": 17,
+            "Capital_Inmovilizado": 4479.5,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 38,
+            "Producto_Nombre": "Côte de Blaye",
+            "Precio_Actual": 263.5,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 18,
+                "Proveedor_Nombre": "Aux Joyeux Ecclésiastiques",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 63,
+                    "Pais": "France",
+                    "Ciudad": "Paris",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 39,
+        "Metricas_Stock": {
+            "Stock_Actual": 69,
+            "Capital_Inmovilizado": 1242.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 39,
+            "Producto_Nombre": "Chartreuse verte",
+            "Precio_Actual": 18.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 18,
+                "Proveedor_Nombre": "Aux Joyeux Ecclésiastiques",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 63,
+                    "Pais": "France",
+                    "Ciudad": "Paris",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 40,
+        "Metricas_Stock": {
+            "Stock_Actual": 123,
+            "Capital_Inmovilizado": 2263.2,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 40,
+            "Producto_Nombre": "Boston Crab Meat",
+            "Precio_Actual": 18.4,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 19,
+                "Proveedor_Nombre": "New England Seafood Cannery",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 14,
+                    "Pais": "USA",
+                    "Ciudad": "Boston",
+                    "Estado": "MA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 41,
+        "Metricas_Stock": {
+            "Stock_Actual": 85,
+            "Capital_Inmovilizado": 820.25,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 41,
+            "Producto_Nombre": "Jack's New England Clam Chowder",
+            "Precio_Actual": 9.65,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 19,
+                "Proveedor_Nombre": "New England Seafood Cannery",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 14,
+                    "Pais": "USA",
+                    "Ciudad": "Boston",
+                    "Estado": "MA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 42,
+        "Metricas_Stock": {
+            "Stock_Actual": 26,
+            "Capital_Inmovilizado": 364.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 42,
+            "Producto_Nombre": "Singaporean Hokkien Fried Mee",
+            "Precio_Actual": 14.0,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 20,
+                "Proveedor_Nombre": "Leka Trading",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 80,
+                    "Pais": "Singapore",
+                    "Ciudad": "Singapore",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 43,
+        "Metricas_Stock": {
+            "Stock_Actual": 17,
+            "Capital_Inmovilizado": 782.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 10
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 43,
+            "Producto_Nombre": "Ipoh Coffee",
+            "Precio_Actual": 46.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 20,
+                "Proveedor_Nombre": "Leka Trading",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 80,
+                    "Pais": "Singapore",
+                    "Ciudad": "Singapore",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 44,
+        "Metricas_Stock": {
+            "Stock_Actual": 27,
+            "Capital_Inmovilizado": 525.15,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 44,
+            "Producto_Nombre": "Gula Malacca",
+            "Precio_Actual": 19.45,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 20,
+                "Proveedor_Nombre": "Leka Trading",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 80,
+                    "Pais": "Singapore",
+                    "Ciudad": "Singapore",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 45,
+        "Metricas_Stock": {
+            "Stock_Actual": 5,
+            "Capital_Inmovilizado": 47.5,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 70
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 45,
+            "Producto_Nombre": "Rogede sild",
+            "Precio_Actual": 9.5,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 21,
+                "Proveedor_Nombre": "Lyngbysild",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 46,
+                    "Pais": "Denmark",
+                    "Ciudad": "Lyngby",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 46,
+        "Metricas_Stock": {
+            "Stock_Actual": 95,
+            "Capital_Inmovilizado": 1140.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 46,
+            "Producto_Nombre": "Spegesild",
+            "Precio_Actual": 12.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 21,
+                "Proveedor_Nombre": "Lyngbysild",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 46,
+                    "Pais": "Denmark",
+                    "Ciudad": "Lyngby",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 47,
+        "Metricas_Stock": {
+            "Stock_Actual": 36,
+            "Capital_Inmovilizado": 342.0,
+            "Dias_Inactividad": 10,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 47,
+            "Producto_Nombre": "Zaanse koeken",
+            "Precio_Actual": 9.5,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 22,
+                "Proveedor_Nombre": "Zaanse Snoepfabriek",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 96,
+                    "Pais": "Netherlands",
+                    "Ciudad": "Zaandam",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 48,
+        "Metricas_Stock": {
+            "Stock_Actual": 15,
+            "Capital_Inmovilizado": 191.25,
+            "Dias_Inactividad": 90,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 70
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 48,
+            "Producto_Nombre": "Chocolade",
+            "Precio_Actual": 12.75,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 22,
+                "Proveedor_Nombre": "Zaanse Snoepfabriek",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 96,
+                    "Pais": "Netherlands",
+                    "Ciudad": "Zaandam",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 49,
+        "Metricas_Stock": {
+            "Stock_Actual": 10,
+            "Capital_Inmovilizado": 200.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 60
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 49,
+            "Producto_Nombre": "Maxilaku",
+            "Precio_Actual": 20.0,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 23,
+                "Proveedor_Nombre": "Karkki Oy",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 40,
+                    "Pais": "Finland",
+                    "Ciudad": "Lappeenranta",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 50,
+        "Metricas_Stock": {
+            "Stock_Actual": 65,
+            "Capital_Inmovilizado": 1056.25,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 50,
+            "Producto_Nombre": "Valkoinen suklaa",
+            "Precio_Actual": 16.25,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 23,
+                "Proveedor_Nombre": "Karkki Oy",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 40,
+                    "Pais": "Finland",
+                    "Ciudad": "Lappeenranta",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 51,
+        "Metricas_Stock": {
+            "Stock_Actual": 20,
+            "Capital_Inmovilizado": 1060.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 51,
+            "Producto_Nombre": "Manjimup Dried Apples",
+            "Precio_Actual": 53.0,
+            "Categoria": {
+                "Categoria_ID": 7,
+                "Categoria_Nombre": "Produce"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 24,
+                "Proveedor_Nombre": "G'day, Mate",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 86,
+                    "Pais": "Australia",
+                    "Ciudad": "Sydney",
+                    "Estado": "NSW"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 52,
+        "Metricas_Stock": {
+            "Stock_Actual": 38,
+            "Capital_Inmovilizado": 266.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 52,
+            "Producto_Nombre": "Filo Mix",
+            "Precio_Actual": 7.0,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 24,
+                "Proveedor_Nombre": "G'day, Mate",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 86,
+                    "Pais": "Australia",
+                    "Ciudad": "Sydney",
+                    "Estado": "NSW"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 53,
+        "Metricas_Stock": {
+            "Stock_Actual": 0,
+            "Capital_Inmovilizado": 0.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 53,
+            "Producto_Nombre": "Perth Pasties",
+            "Precio_Actual": 32.8,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 24,
+                "Proveedor_Nombre": "G'day, Mate",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 86,
+                    "Pais": "Australia",
+                    "Ciudad": "Sydney",
+                    "Estado": "NSW"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 54,
+        "Metricas_Stock": {
+            "Stock_Actual": 21,
+            "Capital_Inmovilizado": 156.45,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 54,
+            "Producto_Nombre": "Tourtière",
+            "Precio_Actual": 7.45,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 25,
+                "Proveedor_Nombre": "Ma Maison",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 55,
+                    "Pais": "Canada",
+                    "Ciudad": "Montréal",
+                    "Estado": "Québec"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 55,
+        "Metricas_Stock": {
+            "Stock_Actual": 115,
+            "Capital_Inmovilizado": 2760.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 55,
+            "Producto_Nombre": "Pâté chinois",
+            "Precio_Actual": 24.0,
+            "Categoria": {
+                "Categoria_ID": 6,
+                "Categoria_Nombre": "Meat/Poultry"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 25,
+                "Proveedor_Nombre": "Ma Maison",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 55,
+                    "Pais": "Canada",
+                    "Ciudad": "Montréal",
+                    "Estado": "Québec"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 56,
+        "Metricas_Stock": {
+            "Stock_Actual": 21,
+            "Capital_Inmovilizado": 798.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 10
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 56,
+            "Producto_Nombre": "Gnocchi di nonna Alice",
+            "Precio_Actual": 38.0,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 26,
+                "Proveedor_Nombre": "Pasta Buttini S.R.L.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 71,
+                    "Pais": "Italy",
+                    "Ciudad": "Salerno",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 57,
+        "Metricas_Stock": {
+            "Stock_Actual": 36,
+            "Capital_Inmovilizado": 702.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 57,
+            "Producto_Nombre": "Ravioli Angelo",
+            "Precio_Actual": 19.5,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 26,
+                "Proveedor_Nombre": "Pasta Buttini S.R.L.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 71,
+                    "Pais": "Italy",
+                    "Ciudad": "Salerno",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 58,
+        "Metricas_Stock": {
+            "Stock_Actual": 62,
+            "Capital_Inmovilizado": 821.5,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 58,
+            "Producto_Nombre": "Escargots de Bourgogne",
+            "Precio_Actual": 13.25,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 27,
+                "Proveedor_Nombre": "Escargots Nouveaux",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 54,
+                    "Pais": "France",
+                    "Ciudad": "Montceau",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 59,
+        "Metricas_Stock": {
+            "Stock_Actual": 79,
+            "Capital_Inmovilizado": 4345.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 59,
+            "Producto_Nombre": "Raclette Courdavault",
+            "Precio_Actual": 55.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 28,
+                "Proveedor_Nombre": "Gai Pâturage",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 5,
+                    "Pais": "France",
+                    "Ciudad": "Annecy",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 60,
+        "Metricas_Stock": {
+            "Stock_Actual": 19,
+            "Capital_Inmovilizado": 646.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 60,
+            "Producto_Nombre": "Camembert Pierrot",
+            "Precio_Actual": 34.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 28,
+                "Proveedor_Nombre": "Gai Pâturage",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 5,
+                    "Pais": "France",
+                    "Ciudad": "Annecy",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 61,
+        "Metricas_Stock": {
+            "Stock_Actual": 113,
+            "Capital_Inmovilizado": 3220.5,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 61,
+            "Producto_Nombre": "Sirop d'érable",
+            "Precio_Actual": 28.5,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 29,
+                "Proveedor_Nombre": "Forêts D'érables",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 82,
+                    "Pais": "Canada",
+                    "Ciudad": "Ste-Hyacinthe",
+                    "Estado": "Québec"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 62,
+        "Metricas_Stock": {
+            "Stock_Actual": 17,
+            "Capital_Inmovilizado": 838.1,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 62,
+            "Producto_Nombre": "Tarte au sucre",
+            "Precio_Actual": 49.3,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 29,
+                "Proveedor_Nombre": "Forêts D'érables",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 82,
+                    "Pais": "Canada",
+                    "Ciudad": "Ste-Hyacinthe",
+                    "Estado": "Québec"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 63,
+        "Metricas_Stock": {
+            "Stock_Actual": 24,
+            "Capital_Inmovilizado": 1053.6,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 63,
+            "Producto_Nombre": "Vegie-spread",
+            "Precio_Actual": 43.9,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 7,
+                "Proveedor_Nombre": "Pavlova, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 52,
+                    "Pais": "Australia",
+                    "Ciudad": "Melbourne",
+                    "Estado": "Victoria"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 64,
+        "Metricas_Stock": {
+            "Stock_Actual": 22,
+            "Capital_Inmovilizado": 731.5,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 80
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 64,
+            "Producto_Nombre": "Wimmers gute Semmelknödel",
+            "Precio_Actual": 33.25,
+            "Categoria": {
+                "Categoria_ID": 5,
+                "Categoria_Nombre": "Grains/Cereals"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 12,
+                "Proveedor_Nombre": "Plutzer Lebensmittelgroßmärkte Ag",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 29,
+                    "Pais": "Germany",
+                    "Ciudad": "Frankfurt",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 65,
+        "Metricas_Stock": {
+            "Stock_Actual": 76,
+            "Capital_Inmovilizado": 1599.8,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 65,
+            "Producto_Nombre": "Louisiana Fiery Hot Pepper Sauce",
+            "Precio_Actual": 21.05,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 2,
+                "Proveedor_Nombre": "New Orleans Cajun Delights",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 59,
+                    "Pais": "USA",
+                    "Ciudad": "New Orleans",
+                    "Estado": "LA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 66,
+        "Metricas_Stock": {
+            "Stock_Actual": 4,
+            "Capital_Inmovilizado": 68.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 100
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 66,
+            "Producto_Nombre": "Louisiana Hot Spiced Okra",
+            "Precio_Actual": 17.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 2,
+                "Proveedor_Nombre": "New Orleans Cajun Delights",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 59,
+                    "Pais": "USA",
+                    "Ciudad": "New Orleans",
+                    "Estado": "LA"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 67,
+        "Metricas_Stock": {
+            "Stock_Actual": 52,
+            "Capital_Inmovilizado": 728.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 10,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 67,
+            "Producto_Nombre": "Laughing Lumberjack Lager",
+            "Precio_Actual": 14.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 16,
+                "Proveedor_Nombre": "Bigfoot Breweries",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 9,
+                    "Pais": "USA",
+                    "Ciudad": "Bend",
+                    "Estado": "OR"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 68,
+        "Metricas_Stock": {
+            "Stock_Actual": 6,
+            "Capital_Inmovilizado": 75.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 10
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 68,
+            "Producto_Nombre": "Scottish Longbreads",
+            "Precio_Actual": 12.5,
+            "Categoria": {
+                "Categoria_ID": 3,
+                "Categoria_Nombre": "Confections"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 8,
+                "Proveedor_Nombre": "Specialty Biscuits, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 49,
+                    "Pais": "UK",
+                    "Ciudad": "Manchester",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 69,
+        "Metricas_Stock": {
+            "Stock_Actual": 26,
+            "Capital_Inmovilizado": 936.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 69,
+            "Producto_Nombre": "Gudbrandsdalsost",
+            "Precio_Actual": 36.0,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 15,
+                "Proveedor_Nombre": "Norske Meierier",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 75,
+                    "Pais": "Norway",
+                    "Ciudad": "Sandvika",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 70,
+        "Metricas_Stock": {
+            "Stock_Actual": 15,
+            "Capital_Inmovilizado": 225.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 30,
+            "Unidades_En_Transito": 10
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 70,
+            "Producto_Nombre": "Outback Lager",
+            "Precio_Actual": 15.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 7,
+                "Proveedor_Nombre": "Pavlova, Ltd.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 52,
+                    "Pais": "Australia",
+                    "Ciudad": "Melbourne",
+                    "Estado": "Victoria"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 71,
+        "Metricas_Stock": {
+            "Stock_Actual": 26,
+            "Capital_Inmovilizado": 559.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 71,
+            "Producto_Nombre": "Flotemysost",
+            "Precio_Actual": 21.5,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 15,
+                "Proveedor_Nombre": "Norske Meierier",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 75,
+                    "Pais": "Norway",
+                    "Ciudad": "Sandvika",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 72,
+        "Metricas_Stock": {
+            "Stock_Actual": 14,
+            "Capital_Inmovilizado": 487.2,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 0,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 72,
+            "Producto_Nombre": "Mozzarella di Giovanni",
+            "Precio_Actual": 34.8,
+            "Categoria": {
+                "Categoria_ID": 4,
+                "Categoria_Nombre": "Dairy Products"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 14,
+                "Proveedor_Nombre": "Formaggi Fortini S.R.L.",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 65,
+                    "Pais": "Italy",
+                    "Ciudad": "Ravenna",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 73,
+        "Metricas_Stock": {
+            "Stock_Actual": 101,
+            "Capital_Inmovilizado": 1515.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 73,
+            "Producto_Nombre": "Röd Kaviar",
+            "Precio_Actual": 15.0,
+            "Categoria": {
+                "Categoria_ID": 8,
+                "Categoria_Nombre": "Seafood"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 17,
+                "Proveedor_Nombre": "Svensk Sjöföda Ab",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 83,
+                    "Pais": "Sweden",
+                    "Ciudad": "Stockholm",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 74,
+        "Metricas_Stock": {
+            "Stock_Actual": 4,
+            "Capital_Inmovilizado": 40.0,
+            "Dias_Inactividad": 2,
+            "Nivel_Reorden": 5,
+            "Unidades_En_Transito": 20
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 74,
+            "Producto_Nombre": "Longlife Tofu",
+            "Precio_Actual": 10.0,
+            "Categoria": {
+                "Categoria_ID": 7,
+                "Categoria_Nombre": "Produce"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 4,
+                "Proveedor_Nombre": "Tokyo Traders",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 88,
+                    "Pais": "Japan",
+                    "Ciudad": "Tokyo",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 75,
+        "Metricas_Stock": {
+            "Stock_Actual": 125,
+            "Capital_Inmovilizado": 968.75,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 25,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 75,
+            "Producto_Nombre": "Rhönbräu Klosterbier",
+            "Precio_Actual": 7.75,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 12,
+                "Proveedor_Nombre": "Plutzer Lebensmittelgroßmärkte Ag",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 29,
+                    "Pais": "Germany",
+                    "Ciudad": "Frankfurt",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 76,
+        "Metricas_Stock": {
+            "Stock_Actual": 57,
+            "Capital_Inmovilizado": 1026.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 20,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 76,
+            "Producto_Nombre": "Lakkalikööri",
+            "Precio_Actual": 18.0,
+            "Categoria": {
+                "Categoria_ID": 1,
+                "Categoria_Nombre": "Beverages"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 23,
+                "Proveedor_Nombre": "Karkki Oy",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 40,
+                    "Pais": "Finland",
+                    "Ciudad": "Lappeenranta",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    },
+    {
+        "Inventario_ID": 77,
+        "Metricas_Stock": {
+            "Stock_Actual": 32,
+            "Capital_Inmovilizado": 416.0,
+            "Dias_Inactividad": 0,
+            "Nivel_Reorden": 15,
+            "Unidades_En_Transito": 0
+        },
+        "Fecha": {
+            "Fecha_ID": 20260405,
+            "Dia": 5,
+            "Mes": 4,
+            "Nombre_Mes": "Abril",
+            "Trimestre": 2,
+            "Nombre_Trimestre": "Segundo Trimestre",
+            "Anio": 2026
+        },
+        "Producto": {
+            "Producto_ID": 77,
+            "Producto_Nombre": "Original Frankfurter grüne Soße",
+            "Precio_Actual": 13.0,
+            "Categoria": {
+                "Categoria_ID": 2,
+                "Categoria_Nombre": "Condiments"
+            },
+            "Proveedor": {
+                "Proveedor_ID": 12,
+                "Proveedor_Nombre": "Plutzer Lebensmittelgroßmärkte Ag",
+                "Geografia_Proveedor": {
+                    "Geografia_ID": 29,
+                    "Pais": "Germany",
+                    "Ciudad": "Frankfurt",
+                    "Estado": "N/A"
+                }
+            }
+        }
+    }
+]

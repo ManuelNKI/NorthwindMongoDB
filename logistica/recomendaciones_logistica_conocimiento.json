@@ -1,0 +1,212 @@
+[
+    {
+        "Pais_Destino":"Argentina",
+        "Perfil_Logistica":"3. Critico",
+        "Sistema":"Conocimiento",
+        "Escenario":"Urgente (Priorizar Puntualidad)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Austria",
+        "Perfil_Logistica":"2. Intermedio",
+        "Sistema":"Conocimiento",
+        "Escenario":"Balanceado (Costo\/Tiempo)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Belgium",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Brazil",
+        "Perfil_Logistica":"3. Critico",
+        "Sistema":"Conocimiento",
+        "Escenario":"Urgente (Priorizar Puntualidad)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Canada",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Denmark",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Finland",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"France",
+        "Perfil_Logistica":"3. Critico",
+        "Sistema":"Conocimiento",
+        "Escenario":"Urgente (Priorizar Puntualidad)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Germany",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Ireland",
+        "Perfil_Logistica":"2. Intermedio",
+        "Sistema":"Conocimiento",
+        "Escenario":"Balanceado (Costo\/Tiempo)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Italy",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Mexico",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Norway",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Poland",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Portugal",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"Spain",
+        "Perfil_Logistica":"3. Critico",
+        "Sistema":"Conocimiento",
+        "Escenario":"Urgente (Priorizar Puntualidad)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Sweden",
+        "Perfil_Logistica":"2. Intermedio",
+        "Sistema":"Conocimiento",
+        "Escenario":"Balanceado (Costo\/Tiempo)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Switzerland",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    },
+    {
+        "Pais_Destino":"UK",
+        "Perfil_Logistica":"3. Critico",
+        "Sistema":"Conocimiento",
+        "Escenario":"Urgente (Priorizar Puntualidad)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"USA",
+        "Perfil_Logistica":"2. Intermedio",
+        "Sistema":"Conocimiento",
+        "Escenario":"Balanceado (Costo\/Tiempo)",
+        "Compania_Recomendada":"Federal Shipping",
+        "Costo_Promedio":80.4412156863,
+        "Retraso_Promedio":0.1960784314,
+        "Preparacion_Promedio":7.2980392157
+    },
+    {
+        "Pais_Destino":"Venezuela",
+        "Perfil_Logistica":"1. Puntual",
+        "Sistema":"Conocimiento",
+        "Escenario":"Económico (Priorizar Ahorro)",
+        "Compania_Recomendada":"Speedy Express",
+        "Costo_Promedio":65.0013253012,
+        "Retraso_Promedio":0.3895582329,
+        "Preparacion_Promedio":8.4337349398
+    }
+]
